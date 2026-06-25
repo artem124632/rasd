@@ -1,0 +1,3150 @@
+<!DOCTYPE html>
+<html lang="ru-RU" dir="ltr">
+	<head>
+		<meta charset="utf-8">
+		<title>Показаны результаты для тегов &#039;правила&#039;. - ReallyWorld</title>
+		
+		
+		
+		
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+	
+	
+
+
+	<meta name="twitter:card" content="summary" />
+
+
+
+	
+		
+			
+				<meta name="robots" content="noindex">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:site_name" content="ReallyWorld">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:locale" content="ru_RU">
+			
+		
+	
+
+
+	
+		<link as="style" rel="preload" href="https://f.reallyworld.me/applications/core/interface/ckeditor/ckeditor/skins/ips/editor.css?t=P1PF" />
+	
+
+	
+		<link as="style" rel="preload" href="https://f.reallyworld.me/applications/core/interface/ckeditor/ckeditor/skins/ips/editor.css?t=P1PF" />
+	
+
+	
+		<link as="style" rel="preload" href="https://f.reallyworld.me/applications/core/interface/ckeditor/ckeditor/skins/ips/editor.css?t=P1PF" />
+	
+
+	
+		<link as="style" rel="preload" href="https://f.reallyworld.me/applications/core/interface/ckeditor/ckeditor/skins/ips/editor.css?t=P1PF" />
+	
+
+
+
+
+<link rel="manifest" href="https://f.reallyworld.me/manifest.webmanifest/">
+<meta name="msapplication-config" content="https://f.reallyworld.me/browserconfig.xml/">
+<meta name="msapplication-starturl" content="/">
+<meta name="application-name" content="ReallyWorld">
+
+<meta name="apple-mobile-web-app-title" content="ReallyWorld">
+
+	<meta name="theme-color" content="#000000">
+
+
+
+
+
+
+
+
+
+
+<link rel="preload" href="//f.reallyworld.me/applications/core/interface/font/fontawesome-webfont.woff2?v=4.7.0" as="font" crossorigin="anonymous">
+		
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+
+
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/341e4a57816af3ba440d891ca87450ff_framework.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/05e81b71abe4f22d6eb8d1a929494829_responsive.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/20446cf2d164adcc029377cb04d43d17_flags.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/90eb5adf50a8c640f633d47fd7eb1778_core.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/f2ef08fd7eaff94a9763df0d2e2aaa1f_streams.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/802f8406e60523fd5b2af0bb4d7ccf04_search.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+	<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/ae8d39c59d6f1b4d32a059629f12aaf5_search_responsive.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+
+
+
+
+<link rel='stylesheet' href='//s3.reallyworld.me/css_built_9/258adbb6e4f3e83cd3b355f84e3fa002_custom.css.gz?v=4e52a1ea3c1781480142' media='all'>
+
+
+
+
+		
+		
+
+	
+	<link rel='shortcut icon' href='//s3.reallyworld.me/monthly_2021_09/1214635080_favicon(1).ico' type="image/x-icon">
+
+	</head>
+	<body class='ipsApp ipsApp_front ipsJS_none ipsClearfix' data-controller='core.front.core.app' data-message="" data-pageApp='core' data-pageLocation='front' data-pageModule='search' data-pageController='search'   >
+		
+		  <a href='#ipsLayout_mainArea' class='ipsHide' title='Перейти к основному содержанию на этой странице' accesskey='m'>Перейти к содержанию</a>
+		
+			<div id='ipsLayout_header' class='ipsClearfix'>
+				
+
+
+
+
+
+				<header>
+					<div class='ipsLayout_container'>
+						
+
+<a href='https://f.reallyworld.me/' id='elSiteTitle' accesskey='1'>ReallyWorld</a>
+
+						
+							
+
+	<ul id='elUserNav' class='ipsList_inline cSignedOut ipsResponsive_showDesktop'>
+		
+        
+		
+        
+        
+            
+            <li id='elSignInLink'>
+                <a href='https://f.reallyworld.me/login/' data-ipsMenu-closeOnClick="false" data-ipsMenu id='elUserSignIn'>
+                    Уже зарегистрированы? Войти &nbsp;<i class='fa fa-caret-down'></i>
+                </a>
+                
+<div id='elUserSignIn_menu' class='ipsMenu ipsMenu_auto ipsHide'>
+	<form accept-charset='utf-8' method='post' action='https://f.reallyworld.me/login/'>
+		<input type="hidden" name="csrfKey" value="c9c696fedd29c54c6916de447081884c">
+		<input type="hidden" name="ref" value="aHR0cHM6Ly9mLnJlYWxseXdvcmxkLm1lL3RhZ3MvJUQwJUJGJUQxJTgwJUQwJUIwJUQwJUIyJUQwJUI4JUQwJUJCJUQwJUIwLw==">
+		<div data-role="loginForm">
+			
+			
+			
+				
+<div class="ipsPad ipsForm ipsForm_vertical">
+	<h4 class="ipsType_sectionHead">Войти</h4>
+	<br><br>
+	<ul class='ipsList_reset'>
+		<li class="ipsFieldRow ipsFieldRow_noLabel ipsFieldRow_fullWidth">
+			
+			
+				<input type="text" placeholder="Отображаемое имя или  email адрес" name="auth" autocomplete="email">
+			
+		</li>
+		<li class="ipsFieldRow ipsFieldRow_noLabel ipsFieldRow_fullWidth">
+			<input type="password" placeholder="Пароль" name="password" autocomplete="current-password">
+		</li>
+		<li class="ipsFieldRow ipsFieldRow_checkbox ipsClearfix">
+			<span class="ipsCustomInput">
+				<input type="checkbox" name="remember_me" id="remember_me_checkbox" value="1" checked aria-checked="true">
+				<span></span>
+			</span>
+			<div class="ipsFieldRow_content">
+				<label class="ipsFieldRow_label" for="remember_me_checkbox">Запомнить</label>
+				<span class="ipsFieldRow_desc">Не рекомендуется для компьютеров с общим доступом</span>
+			</div>
+		</li>
+		<li class="ipsFieldRow ipsFieldRow_fullWidth">
+			<button type="submit" name="_processLogin" value="usernamepassword" class="ipsButton ipsButton_primary ipsButton_small" id="elSignIn_submit">Войти</button>
+			
+				<p class="ipsType_right ipsType_small">
+					
+						<a href='https://f.reallyworld.me/lostpassword/' data-ipsDialog data-ipsDialog-title='Забыли пароль?'>
+					
+					Забыли пароль?</a>
+				</p>
+			
+		</li>
+	</ul>
+</div>
+			
+		</div>
+	</form>
+</div>
+            </li>
+            
+        
+		
+			<li>
+				
+					<a href='https://f.reallyworld.me/register/' data-ipsDialog data-ipsDialog-size='narrow' data-ipsDialog-title='Регистрация' id='elRegisterButton' class='ipsButton ipsButton_normal ipsButton_primary'>Регистрация</a>
+				
+			</li>
+		
+	</ul>
+
+							
+<ul class='ipsMobileHamburger ipsList_reset ipsResponsive_hideDesktop'>
+	<li data-ipsDrawer data-ipsDrawer-drawerElem='#elMobileDrawer'>
+		<a href='#'>
+			
+			
+				
+			
+			
+			
+			<i class='fa fa-navicon'></i>
+		</a>
+	</li>
+</ul>
+						
+					</div>
+				</header>
+				
+
+	<nav data-controller='core.front.core.navBar' class=' ipsResponsive_showDesktop'>
+		<div class='ipsNavBar_primary ipsLayout_container '>
+			<ul data-role="primaryNavBar" class='ipsClearfix'>
+				
+
+
+	
+		
+		
+		<li  id='elNavSecondary_1' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://f.reallyworld.me"  data-navItem-id="1" >
+					Сайт<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+	
+
+	
+		
+		
+		<li  id='elNavSecondary_10' data-role="navBarItem" data-navApp="forums" data-navExt="Forums">
+			
+			
+				<a href="https://f.reallyworld.me"  data-navItem-id="10" >
+					Форумы<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+	
+
+	
+		
+		
+		<li  id='elNavSecondary_12' data-role="navBarItem" data-navApp="core" data-navExt="StaffDirectory">
+			
+			
+				<a href="https://f.reallyworld.me/staff/"  data-navItem-id="12" >
+					Модераторы<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		<li  id='elNavSecondary_13' data-role="navBarItem" data-navApp="core" data-navExt="OnlineUsers">
+			
+			
+				<a href="https://f.reallyworld.me/online/"  data-navItem-id="13" >
+					Пользователи онлайн<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		<li  id='elNavSecondary_14' data-role="navBarItem" data-navApp="core" data-navExt="Leaderboard">
+			
+			
+				<a href="https://f.reallyworld.me/leaderboard/"  data-navItem-id="14" >
+					Лидеры<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_1' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_1' id='elNavigationMore_1_dropdown'>Больше <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_1_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+			
+		
+		<li class='ipsNavBar_active' data-active id='elNavSecondary_2' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://f.reallyworld.me/discover/"  data-navItem-id="2" data-navDefault>
+					Активность<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		<li  id='elNavSecondary_4' data-role="navBarItem" data-navApp="core" data-navExt="AllActivity">
+			
+			
+				<a href="https://f.reallyworld.me/discover/"  data-navItem-id="4" >
+					Активность<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+	
+		
+		
+			
+		
+		<li class='ipsNavBar_active' data-active id='elNavSecondary_8' data-role="navBarItem" data-navApp="core" data-navExt="Search">
+			
+			
+				<a href="https://f.reallyworld.me/search/"  data-navItem-id="8" data-navDefault>
+					Поиск<span class='ipsNavBar_active__identifier'></span>
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_2' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_2' id='elNavigationMore_2_dropdown'>Больше <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_2_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+				<li class='ipsHide' id='elNavigationMore' data-role='navMore'>
+					<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore' id='elNavigationMore_dropdown'>Больше</a>
+					<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+						<li class='ipsHide' id='elNavigationMore_more' data-role='navMore'>
+							<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_more' id='elNavigationMore_more_dropdown'>Больше <i class='fa fa-caret-down'></i></a>
+							<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_more_dropdown_menu' data-role='moreDropdown'></ul>
+						</li>
+					</ul>
+				</li>
+			</ul>
+			
+
+	<div id="elSearchWrapper">
+		<div id='elSearch' data-controller="core.front.core.quickSearch">
+			<form accept-charset='utf-8' action='//f.reallyworld.me/search/?do=quicksearch' method='post'>
+                <input type='search' id='elSearchField' placeholder='Поиск...' name='q' autocomplete='off' aria-label='Поиск'>
+                <details class='cSearchFilter'>
+                    <summary class='cSearchFilter__text'></summary>
+                    <ul class='cSearchFilter__menu'>
+                        
+                        <li><label><input type="radio" name="type" value="all"  checked><span class='cSearchFilter__menuText'>Везде</span></label></li>
+                        
+                        
+                            <li><label><input type="radio" name="type" value="core_statuses_status"><span class='cSearchFilter__menuText'>Обновления статусов</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="forums_topic"><span class='cSearchFilter__menuText'>Темы</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="core_members"><span class='cSearchFilter__menuText'>Пользователи</span></label></li>
+                        
+                    </ul>
+                </details>
+				<button class='cSearchSubmit' type="submit" aria-label='Поиск'><i class="fa fa-search"></i></button>
+			</form>
+		</div>
+	</div>
+
+		</div>
+	</nav>
+
+				
+<ul id='elMobileNav' class='ipsResponsive_hideDesktop' data-controller='core.front.core.mobileNav'>
+	
+		
+			<li id='elMobileBreadcrumb'>
+				<a href='https://f.reallyworld.me/'>
+					<span>Главная</span>
+				</a>
+			</li>
+		
+	
+	
+	
+	<li >
+		<a data-action="defaultStream" href='https://f.reallyworld.me/discover/'><i class="fa fa-newspaper-o" aria-hidden="true"></i></a>
+	</li>
+
+	
+
+	
+		<li class='ipsJS_show'>
+			<a href='https://f.reallyworld.me/search/'><i class='fa fa-search'></i></a>
+		</li>
+	
+</ul>
+			</div>
+		
+		<main id='ipsLayout_body' class='ipsLayout_container'>
+			<div id='ipsLayout_contentArea'>
+				<div id='ipsLayout_contentWrapper'>
+					
+<nav class='ipsBreadcrumb ipsBreadcrumb_top ipsFaded_withHover'>
+	
+
+	<ul class='ipsList_inline ipsPos_right'>
+		
+		<li >
+			<a data-action="defaultStream" class='ipsType_light '  href='https://f.reallyworld.me/discover/'><i class="fa fa-newspaper-o" aria-hidden="true"></i> <span>Активность</span></a>
+		</li>
+		
+	</ul>
+
+	<ul data-role="breadcrumbList">
+		<li>
+			<a title="Главная" href='https://f.reallyworld.me/'>
+				<span>Главная <i class='fa fa-angle-right'></i></span>
+			</a>
+		</li>
+		
+		
+			<li>
+				
+					<a href='https://f.reallyworld.me/search/'>
+						<span>Поиск </span>
+					</a>
+				
+			</li>
+		
+	</ul>
+</nav>
+					
+					<div id='ipsLayout_mainArea'>
+						
+						
+						
+						
+
+	
+
+
+
+
+						
+
+<div data-controller='core.front.search.main' data-baseURL='https://f.reallyworld.me/search/'>
+	<div class='ipsResponsive_hidePhone ipsPageHeader'>
+		<h1 class='ipsType_pageTitle'>Поиск</h1>
+		<p class='ipsType_reset ipsType_large ' data-role='searchBlurb'>Показаны результаты для тегов &#039;правила&#039;.</p>
+	</div>
+	
+	
+
+	<div class='ipsBox ipsPadding ipsResponsive_pull ipsMargin_top' data-controller='core.front.search.filters' id='elSearchFilters'>
+		
+
+
+<form accept-charset='utf-8' class="ipsForm ipsForm_vertical" method='post' action='https://f.reallyworld.me/tags/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0/' data-ipsForm id='elSearchFilters_content'>
+	<input type="hidden" name="form_submitted" value="1">
+	
+		<input type="hidden" name="csrfKey" value="c9c696fedd29c54c6916de447081884c">
+	
+		<input type="hidden" name="sortby" value="relevancy">
+	
+
+	
+
+	<div class='ipsFlex ipsFlex-ai:start ipsGap cSearchMainBar'>
+		<button type='submit' class='ipsFlex-flex:00 cSearchPretendButton' tabindex='-1'><i class='fa fa-search ipsType_huge'></i></button>
+		<div class='ipsFlex-flex:11'>
+			<div class='cSearchWrapper'>
+				<input type='text' id='elMainSearchInput' name='q' value='' placeholder='Поисковая фраза' autofocus class='ipsField_primary ipsField_fullWidth'>
+				<div class='cSearchWrapper__button'>
+					<button type='submit' id='elSearchSubmit' class='ipsButton ipsButton_primary ipsButton_verySmall ipsPos_right ipsResponsive_hidePhone ' data-action='searchAgain'>Искать снова</button>
+				</div>
+			</div>
+			<div class='ipsFlex ipsFlex-ai:center ipsFlex-fw:wrap'>
+				<div class='ipsFlex-flex:11 ipsType_brandedLinks'>
+					<div class='ipsMargin_top' data-role="hints">
+					
+
+			
+				</div>
+				</div>
+				<div>
+					<p class='ipsType_reset ipsMargin_top ' data-action='showFilters'>
+						<a href='#' class='ipsButton ipsButton_light ipsButton_verySmall'><i class='fa fa-plus'></i> Другие варианты поиска</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div data-role='searchFilters' class='ipsSpacer_top ipsBox ipsBox--child ipsHide'>
+		
+		<div class='ipsTabs ipsTabs_stretch ipsClearfix' id='elTabs_search' data-ipsTabBar data-ipsTabBar-contentArea='#elTabs_search_content'>
+			<a href="#elTabs_search" data-action="expandTabs"><i class="fa fa-caret-down"></i></a>
+			<ul role='tablist'>
+				<li>
+					<a href='#' id="elTab_searchContent" class="ipsTabs_item ipsTabs_activeItem ipsType_center" title="Поиск в нашем контенте" role="tab" aria-selected="true">
+						Поиск контента
+					</a>
+				</li>
+				<li>
+					<a href='#' id="elTab_searchMembers" class="ipsTabs_item  ipsType_center" title="Поиск наших пользователей" role="tab" >
+						Поиск пользователя
+					</a>
+				</li>
+			</ul>
+		</div>
+		
+		<section id='elTabs_search_content' class='ipsTabs_panels'>
+			<div id='ipsTabs_elTabs_search_elTab_searchContent_panel' class='ipsTabs_panel' data-tabType='content'>
+				<div class='ipsPad_double'>
+					<div class=''>		
+						<ul class='ipsList_reset'>
+							
+								
+									<li class='ipsSpacer_half  ipsFieldRow_fullWidth' data-role='searchTags'>
+										<h3 class="ipsType_reset ipsType_large cStreamForm_title ipsSpacer_bottom ipsSpacer_half">Поиск по тегам</h3>
+										
+
+
+	
+
+
+
+
+
+	
+		
+
+
+<div>
+
+<textarea
+	name="tags"
+	id='elInput_tags'
+	class=""
+	
+	
+	
+	
+	data-ipsAutocomplete
+	
+	data-ipsAutocomplete-forceLower
+	data-ipsAutocomplete-lang='ac_optional'
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	data-ipsAutocomplete-minimized
+>правила</textarea>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+										<span class='ipsType_light ipsType_small'>Введите теги через запятую.</span>
+									</li>
+								
+								
+									<li class='ipsSpacer_top ipsSpacer_half ipsHide' data-role='searchTermsOrTags'>
+										<ul class='ipsFieldRow_content ipsList_reset'>
+											<li class='ipsFieldRow_inlineCheckbox'>
+												<span class='ipsCustomInput'>
+													<input type='radio' name="eitherTermsOrTags" value="or" id='elRadio_eitherTermsOrTags_or' checked>
+													<span></span>
+												</span> <label for='elRadio_eitherTermsOrTags_or'>Соответствующая фраза <strong>ИЛИ</strong> теги</label>
+											</li>
+											<li class='ipsFieldRow_inlineCheckbox'>
+												<span class='ipsCustomInput'>
+													<input type='radio' name="eitherTermsOrTags" value="and" id='elRadio_eitherTermsOrTags_and' >
+													<span></span>
+												</span> <label for='elRadio_eitherTermsOrTags_and'>Соответствующая фраза <strong>И</strong> теги</label>
+											</li>
+										</ul>
+									</li>
+								
+							
+							
+								<li class='ipsSpacer_top ipsHide ipsFieldRow_fullWidth' data-role='searchAuthors'>
+									<h3 class="ipsType_reset ipsType_large cStreamForm_title ipsSpacer_bottom ipsSpacer_half">Поиск по автору</h3>
+									
+
+
+	
+
+
+
+
+
+
+<div>
+
+<textarea
+	name="author"
+	id='elInput_author'
+	class=""
+	
+	
+	
+	
+	data-ipsAutocomplete
+	
+	
+	data-ipsAutocomplete-lang='mem_optional'
+	data-ipsAutocomplete-maxItems='1'
+	
+		data-ipsAutocomplete-unique
+	
+	
+		data-ipsAutocomplete-dataSource="https://f.reallyworld.me/index.php?app=core&amp;module=system&amp;controller=ajax&amp;do=findMember"
+		data-ipsAutocomplete-queryParam='input'
+	
+	
+		data-ipsAutocomplete-resultItemTemplate="core.autocomplete.memberItem"
+	
+	
+	
+	data-ipsAutocomplete-minAjaxLength='3'
+	data-ipsAutocomplete-disallowedCharacters='[]'
+	data-ipsAutocomplete-commaTrigger='false'
+	
+></textarea>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+								</li>
+							
+						</ul>
+						
+							<ul class="ipsList_inline ipsType_normal ipsJS_show">
+								
+								
+									<li><a href="#" data-action="searchByAuthors" data-opens='searchAuthors'><i class="fa fa-plus"></i> Поиск по автору</a></li>
+								
+							</ul>
+						
+					</div>
+
+					<div class='ipsGrid ipsGrid_collapsePhone ipsSpacer_top ipsSpacer_double'>
+						
+							
+							<div class='ipsGrid_span3'>
+								<h3 class="ipsType_reset ipsType_large cStreamForm_title ipsSpacer_bottom ipsSpacer_half">Тип контента</h3>
+								<ul class="ipsSideMenu_list ipsSideMenu_withRadios ipsSideMenu_small ipsType_normal" data-role='searchApp' data-ipsSideMenu data-ipsSideMenu-type="radio" data-ipsSideMenu-responsive="false">
+									
+										
+										<li>
+											<span id='elSearchToggle_' class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue=''>
+												<input type="radio" name="type" value="" checked id="elRadio_type_" data-control="toggle" data-toggles="club" data-toggle-visibleCheck='#elSearchToggle_'>
+												<label for='elRadio_type_' id='elField_type__label' data-role='searchAppTitle'>Везде</label>
+											</span>
+										</li>
+									
+										
+										<li>
+											<span id='elSearchToggle_core_statuses_status' class='ipsSideMenu_item ' data-ipsMenuValue='core_statuses_status'>
+												<input type="radio" name="type" value="core_statuses_status"  id="elRadio_type_core_statuses_status" data-control="toggle" data-toggles="core_statuses_status_node,search_min_comments" data-toggle-visibleCheck='#elSearchToggle_core_statuses_status'>
+												<label for='elRadio_type_core_statuses_status' id='elField_type_core_statuses_status_label' data-role='searchAppTitle'>Обновления статусов</label>
+											</span>
+										</li>
+									
+										
+										<li>
+											<span id='elSearchToggle_forums_topic' class='ipsSideMenu_item ' data-ipsMenuValue='forums_topic'>
+												<input type="radio" name="type" value="forums_topic"  id="elRadio_type_forums_topic" data-control="toggle" data-toggles="forums_topic_node,search_min_views,search_min_replies" data-toggle-visibleCheck='#elSearchToggle_forums_topic'>
+												<label for='elRadio_type_forums_topic' id='elField_type_forums_topic_label' data-role='searchAppTitle'>Темы</label>
+											</span>
+										</li>
+									
+								</ul>
+								
+								
+									<br>
+									
+										<div id="forums_topic_node">
+											<h3 class="ipsType_reset ipsType_large cStreamForm_title ipsSpacer_bottom ipsSpacer_half">Форумы</h3>
+											
+<div class='ipsSelectTree ipsJS_show' data-name='forums_topic_node' data-ipsSelectTree data-ipsSelectTree-url="https://f.reallyworld.me/tags/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0/?_nodeSelectName=forums_topic_node" data-ipsSelectTree-multiple data-ipsSelectTree-selected='[]'>
+	<input type="hidden" name="forums_topic_node" value="" data-role="nodeValue">
+	<div class='ipsSelectTree_value ipsSelectTree_placeholder'></div>
+	<span class='ipsSelectTree_expand'><i class='fa fa-chevron-down'></i></span>
+	<div class='ipsSelectTree_nodes ipsHide'>
+		<div data-role='nodeList' class='ipsScrollbar'>
+			
+				
+
+	<ul class='ipsList_reset'>
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled ipsSelectTree_withChildren ipsSelectTree_itemOpen' data-id="5" data-breadcrumb='[]' data-childrenloaded="true">
+								
+									<a href='#' data-action="getChildren" class='ipsSelectTree_toggle'></a>
+								
+								<span data-role="nodeTitle">
+									
+										Основной раздел.
+									
+								</span>
+							</div>
+							
+								<div data-role="childWrapper">
+									
+
+	<ul class='ipsList_reset'>
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled ipsSelectTree_withChildren ' data-id="27" data-breadcrumb='[&quot;\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0440\u0430\u0437\u0434\u0435\u043b.&quot;]' >
+								
+									<a href='#' data-action="getChildren" class='ipsSelectTree_toggle'></a>
+								
+								<span data-role="nodeTitle">
+									
+										Технический раздел проекта.
+									
+								</span>
+							</div>
+							
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled  ' data-id="28" data-breadcrumb='[&quot;\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0440\u0430\u0437\u0434\u0435\u043b.&quot;]' >
+								
+								<span data-role="nodeTitle">
+									
+										Сотрудничество YouTube.
+									
+								</span>
+							</div>
+							
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						<div data-action="nodeSelect" class='ipsSelectTree_item  ' data-id="35" data-breadcrumb='[&quot;\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0440\u0430\u0437\u0434\u0435\u043b.&quot;]'  >
+							
+							<span data-role="nodeTitle">
+								
+									Правила Персонала.
+								
+							</span>
+						</div>
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						<div data-action="nodeSelect" class='ipsSelectTree_item  ' data-id="6" data-breadcrumb='[&quot;\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0440\u0430\u0437\u0434\u0435\u043b.&quot;]'  >
+							
+							<span data-role="nodeTitle">
+								
+									Правила форума.
+								
+							</span>
+						</div>
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled  ' data-id="29" data-breadcrumb='[&quot;\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0440\u0430\u0437\u0434\u0435\u043b.&quot;]' >
+								
+								<span data-role="nodeTitle">
+									
+										Группа Вконтакте.
+									
+								</span>
+							</div>
+							
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						<div data-action="nodeSelect" class='ipsSelectTree_item  ' data-id="99" data-breadcrumb='[&quot;\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439 \u0440\u0430\u0437\u0434\u0435\u043b.&quot;]'  >
+							
+							<span data-role="nodeTitle">
+								
+									Жалобы на АнтиСпам
+								
+							</span>
+						</div>
+						
+					
+				</li>
+			
+		
+		
+	</ul>
+
+								</div>
+							
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled ipsSelectTree_withChildren ipsSelectTree_itemOpen' data-id="7" data-breadcrumb='[]' data-childrenloaded="true">
+								
+									<a href='#' data-action="getChildren" class='ipsSelectTree_toggle'></a>
+								
+								<span data-role="nodeTitle">
+									
+										Гриферское выживание
+									
+								</span>
+							</div>
+							
+								<div data-role="childWrapper">
+									
+
+	<ul class='ipsList_reset'>
+		
+			
+				<li>
+					
+						<div data-action="nodeSelect" class='ipsSelectTree_item  ' data-id="8" data-breadcrumb='[&quot;\u0413\u0440\u0438\u0444\u0435\u0440\u0441\u043a\u043e\u0435 \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435&quot;]'  >
+							
+							<span data-role="nodeTitle">
+								
+									Правила режима &quot;Гриферское выживание&quot; - ReallyWorld
+								
+							</span>
+						</div>
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled ipsSelectTree_withChildren ' data-id="15" data-breadcrumb='[&quot;\u0413\u0440\u0438\u0444\u0435\u0440\u0441\u043a\u043e\u0435 \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435&quot;]' >
+								
+									<a href='#' data-action="getChildren" class='ipsSelectTree_toggle'></a>
+								
+								<span data-role="nodeTitle">
+									
+										Набор в состав проекта.
+									
+								</span>
+							</div>
+							
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						
+							<div class='ipsSelectTree_item ipsSelectTree_itemDisabled ipsSelectTree_withChildren ' data-id="9" data-breadcrumb='[&quot;\u0413\u0440\u0438\u0444\u0435\u0440\u0441\u043a\u043e\u0435 \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435&quot;]' >
+								
+									<a href='#' data-action="getChildren" class='ipsSelectTree_toggle'></a>
+								
+								<span data-role="nodeTitle">
+									
+										Жалобы на администрацию и на игроков.
+									
+								</span>
+							</div>
+							
+						
+					
+				</li>
+			
+		
+			
+				<li>
+					
+						<div data-action="nodeSelect" class='ipsSelectTree_item  ' data-id="104" data-breadcrumb='[&quot;\u0413\u0440\u0438\u0444\u0435\u0440\u0441\u043a\u043e\u0435 \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435&quot;]'  >
+							
+							<span data-role="nodeTitle">
+								
+									Жалобы на Администрацию ФОРУМА
+								
+							</span>
+						</div>
+						
+					
+				</li>
+			
+		
+		
+	</ul>
+
+								</div>
+							
+						
+					
+				</li>
+			
+		
+		
+	</ul>
+
+			
+		</div>
+		
+	</div>
+</div>
+
+<noscript>
+	
+		<a href="https://f.reallyworld.me/tags/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0/?_nodeSelectName=forums_topic_node&amp;_noJs=1">Нажмите здесь для перезагрузки страницы и включения определённых функций.</a>
+	
+</noscript>
+										</div>
+									
+								
+								
+								
+
+								<hr class='ipsHr ipsSpacer_both ipsResponsive_showPhone ipsResponsive_block'>
+							</div>
+						
+						<div class='ipsGrid_span9'>
+							<div class='ipsGrid_span9' data-role='searchFilters' id='elSearchFiltersMain'>
+								<div class='ipsGrid ipsGrid_collapsePhone'>
+									<div class='ipsGrid_span6'>
+										<h3 class="ipsType_reset ipsType_large cStreamForm_title">Поиск результатов в...</h3>
+										<ul class='ipsSideMenu_list ipsSideMenu_withRadios ipsSideMenu_small ipsType_normal ipsSpacer_top ipsSpacer_half' role="radiogroup" data-ipsSideMenu data-ipsSideMenu-type="radio" data-ipsSideMenu-responsive="false" data-filterType='searchIn'>
+											
+												<li>
+													<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='all'>
+														<input type="radio" name="search_in" value="all" checked id="elRadio_searchIn_full_all">
+														<label for='elRadio_searchIn_full_all' id='elField_searchIn_full_label_all'>Заголовки и содержание контента</label>
+													</span>
+												</li>
+											
+												<li>
+													<span class='ipsSideMenu_item ' data-ipsMenuValue='titles'>
+														<input type="radio" name="search_in" value="titles"  id="elRadio_searchIn_full_titles">
+														<label for='elRadio_searchIn_full_titles' id='elField_searchIn_full_label_titles'>Только заголовки контента</label>
+													</span>
+												</li>
+											
+										</ul>
+									</div>
+									<div class='ipsGrid_span6'>
+										<h3 class="ipsType_reset ipsType_large cStreamForm_title">Поиск контента, содержащего...</h3>
+										<ul class='ipsSideMenu_list ipsSideMenu_withRadios ipsSideMenu_small ipsType_normal ipsSpacer_top ipsSpacer_half' role="radiogroup" data-ipsSideMenu data-ipsSideMenu-type="radio" data-ipsSideMenu-responsive="false" data-filterType='andOr'>
+											
+												<li>
+													<span class='ipsSideMenu_item ' data-ipsMenuValue='and'>
+														<input type="radio" name="search_and_or" value="and"  id="elRadio_andOr_full_and">
+														<label for='elRadio_andOr_full_and' id='elField_andOr_full_label_and'><em>Все</em> слова запроса</label>
+													</span>
+												</li>
+											
+												<li>
+													<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='or'>
+														<input type="radio" name="search_and_or" value="or" checked id="elRadio_andOr_full_or">
+														<label for='elRadio_andOr_full_or' id='elField_andOr_full_label_or'><em>Любое</em> слово запроса</label>
+													</span>
+												</li>
+											
+										</ul>
+									</div>
+								</div>
+								<br>
+								<div class='ipsGrid ipsGrid_collapsePhone'>
+									
+										<div class='ipsGrid_span6'>
+											<h3 class="ipsType_reset ipsType_large cStreamForm_title">Дата создания</h3>
+											<ul class="ipsSideMenu_list ipsSideMenu_withRadios ipsSideMenu_small ipsType_normal ipsSpacer_top ipsSpacer_half" role="radiogroup" data-ipsSideMenu data-ipsSideMenu-type="radio" data-ipsSideMenu-responsive="false" data-filterType='dateCreated'>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='any'>
+															<input type="radio" name="startDate" value="any" checked id="elRadio_startDate_any">
+															<label for='elRadio_startDate_any' id='elField_startDate_label_any'>Все</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='day'>
+															<input type="radio" name="startDate" value="day"  id="elRadio_startDate_day">
+															<label for='elRadio_startDate_day' id='elField_startDate_label_day'>Последние 24 часа</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='week'>
+															<input type="radio" name="startDate" value="week"  id="elRadio_startDate_week">
+															<label for='elRadio_startDate_week' id='elField_startDate_label_week'>Последняя неделя</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='month'>
+															<input type="radio" name="startDate" value="month"  id="elRadio_startDate_month">
+															<label for='elRadio_startDate_month' id='elField_startDate_label_month'>Последний месяц</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='six_months'>
+															<input type="radio" name="startDate" value="six_months"  id="elRadio_startDate_six_months">
+															<label for='elRadio_startDate_six_months' id='elField_startDate_label_six_months'>Последние 6 месяцев</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='year'>
+															<input type="radio" name="startDate" value="year"  id="elRadio_startDate_year">
+															<label for='elRadio_startDate_year' id='elField_startDate_label_year'>Последний год</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='custom'>
+															<input type="radio" name="startDate" value="custom"  id="elRadio_startDate_custom">
+															<label for='elRadio_startDate_custom' id='elField_startDate_label_custom'>Кастом</label>
+														</span>
+													</li>
+												
+												<li class='ipsGrid ipsGrid_collapsePhone cStreamForm_dates ipsAreaBackground_light ipsPad_half ipsJS_hide' data-role="dateForm">
+													<div class='ipsGrid_span6'>
+                                                        
+														<h4 class='ipsType_minorHeading'>Начало</h4>
+														<input type='date' name='startDateCustom[start]' data-control='date' data-role='start' value=''>
+													</div>
+													<div class='ipsGrid_span6'>
+                                                        
+														<h4 class='ipsType_minorHeading'>Конец</h4>
+														<input type='date' name='startDateCustom[end]' data-control='date' data-role='end' value=''>
+                                                    </div>
+												</li>
+											</ul>
+											<hr class='ipsHr ipsSpacer_both ipsResponsive_showPhone ipsResponsive_block'>
+										</div>
+									
+									
+										<div class='ipsGrid_span6'>
+											<h3 class="ipsType_reset ipsType_large cStreamForm_title">Дата обновления</h3>
+											<ul class="ipsSideMenu_list ipsSideMenu_withRadios ipsSideMenu_small ipsType_normal ipsSpacer_top ipsSpacer_half" role="radiogroup" data-ipsSideMenu data-ipsSideMenu-type="radio" data-ipsSideMenu-responsive="false" data-filterType='dateUpdated'>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='any'>
+															<input type="radio" name="updatedDate" value="any" checked id="elRadio_updatedDate_any">
+															<label for='elRadio_updatedDate_any' id='elField_updatedDate_label_any'>Все</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='day'>
+															<input type="radio" name="updatedDate" value="day"  id="elRadio_updatedDate_day">
+															<label for='elRadio_updatedDate_day' id='elField_updatedDate_label_day'>Последние 24 часа</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='week'>
+															<input type="radio" name="updatedDate" value="week"  id="elRadio_updatedDate_week">
+															<label for='elRadio_updatedDate_week' id='elField_updatedDate_label_week'>Последняя неделя</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='month'>
+															<input type="radio" name="updatedDate" value="month"  id="elRadio_updatedDate_month">
+															<label for='elRadio_updatedDate_month' id='elField_updatedDate_label_month'>Последний месяц</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='six_months'>
+															<input type="radio" name="updatedDate" value="six_months"  id="elRadio_updatedDate_six_months">
+															<label for='elRadio_updatedDate_six_months' id='elField_updatedDate_label_six_months'>Последние 6 месяцев</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='year'>
+															<input type="radio" name="updatedDate" value="year"  id="elRadio_updatedDate_year">
+															<label for='elRadio_updatedDate_year' id='elField_updatedDate_label_year'>Последний год</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ' data-ipsMenuValue='custom'>
+															<input type="radio" name="updatedDate" value="custom"  id="elRadio_updatedDate_custom">
+															<label for='elRadio_updatedDate_custom' id='elField_updatedDate_label_custom'>Кастом</label>
+														</span>
+													</li>
+												
+												<li class='ipsGrid ipsGrid_collapsePhone cStreamForm_dates ipsAreaBackground_light ipsPad_half ipsJS_hide' data-role="dateForm">
+													<div class='ipsGrid_span6'>
+                                                        
+														<h4 class='ipsType_minorHeading'>Начало</h4>
+														<input type='date' name='updatedDateCustom[start]' data-control='date' data-role='start' value=''>
+													</div>
+													<div class='ipsGrid_span6'>
+                                                        
+														<h4 class='ipsType_minorHeading'>Конец</h4>
+														<input type='date' name='updatedDateCustom[end]' data-control='date' data-role='end' value=''>
+													</div>
+												</li>
+											</ul>
+										</div>
+									
+								</div>
+
+								<hr class='ipsHr'>
+
+								<h3 class="ipsType_reset ipsType_large cStreamForm_title" id="elSearch_filter_by_number">Фильтр по количеству...</h3>
+								<ul class="ipsList_inline ipsSpacer_top ipsSpacer_half ipsType_normal">
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+									
+										
+											<li id='search_min_comments'>
+												<a href="#elSearch_search_min_comments_menu" data-ipsMenu data-ipsMenu-appendTo='#elSearchFilters_content' data-ipsMenu-closeOnClick='false' id='elSearch_search_min_comments' data-role='search_min_comments_link'><span class='ipsBadge ipsBadge_small ipsBadge_style1 ipsHide' data-role='fieldCount'>0</span> Комментариев <i class='fa fa-caret-down'></i></a>
+												<div class='ipsMenu ipsMenu_medium ipsFieldRow_fullWidth ipsPad ipsHide' id='elSearch_search_min_comments_menu'>
+													<h4 class="ipsType_reset ipsType_minorHeading ipsSpacer_bottom ipsSpacer_half">Минимальное количество комментариев</h4>
+													<div class='ipsFieldRow_fullWidth'>
+														
+
+
+<input
+	type="number"
+	name="search_min_comments"
+	
+	size="5"
+	
+	
+		value="0"
+	
+	class="ipsField_short"
+	
+		min="0"
+	
+	
+	
+		step="any"
+	
+	
+	
+>
+
+
+
+
+													</div>
+												</div>
+											</li>
+										
+									
+										
+											<li id='search_min_replies'>
+												<a href="#elSearch_search_min_replies_menu" data-ipsMenu data-ipsMenu-appendTo='#elSearchFilters_content' data-ipsMenu-closeOnClick='false' id='elSearch_search_min_replies' data-role='search_min_replies_link'><span class='ipsBadge ipsBadge_small ipsBadge_style1 ipsHide' data-role='fieldCount'>0</span> Ответов <i class='fa fa-caret-down'></i></a>
+												<div class='ipsMenu ipsMenu_medium ipsFieldRow_fullWidth ipsPad ipsHide' id='elSearch_search_min_replies_menu'>
+													<h4 class="ipsType_reset ipsType_minorHeading ipsSpacer_bottom ipsSpacer_half">Минимальное количество ответов</h4>
+													<div class='ipsFieldRow_fullWidth'>
+														
+
+
+<input
+	type="number"
+	name="search_min_replies"
+	
+	size="5"
+	
+	
+		value="0"
+	
+	class="ipsField_short"
+	
+		min="0"
+	
+	
+	
+		step="any"
+	
+	
+	
+>
+
+
+
+
+													</div>
+												</div>
+											</li>
+										
+									
+										
+											<li id='search_min_views'>
+												<a href="#elSearch_search_min_views_menu" data-ipsMenu data-ipsMenu-appendTo='#elSearchFilters_content' data-ipsMenu-closeOnClick='false' id='elSearch_search_min_views' data-role='search_min_views_link'><span class='ipsBadge ipsBadge_small ipsBadge_style1 ipsHide' data-role='fieldCount'>0</span> Просмотров <i class='fa fa-caret-down'></i></a>
+												<div class='ipsMenu ipsMenu_medium ipsFieldRow_fullWidth ipsPad ipsHide' id='elSearch_search_min_views_menu'>
+													<h4 class="ipsType_reset ipsType_minorHeading ipsSpacer_bottom ipsSpacer_half">Минимальное количество просмотров</h4>
+													<div class='ipsFieldRow_fullWidth'>
+														
+
+
+<input
+	type="number"
+	name="search_min_views"
+	
+	size="5"
+	
+	
+		value="0"
+	
+	class="ipsField_short"
+	
+		min="0"
+	
+	
+	
+		step="any"
+	
+	
+	
+>
+
+
+
+
+													</div>
+												</div>
+											</li>
+										
+									
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+				<div id='ipsTabs_elTabs_search_elTab_searchMembers_panel' class='ipsTabs_panel' data-tabType='members'>
+					
+					
+					
+					<div class='ipsPad_double'>
+						<span class='ipsJS_hide'>
+							<input type="radio" name="type" value="core_members"  id="elRadio_type_core_members">
+							<label for='elRadio_type_core_members' id='elField_type_core_members_label' data-role='searchAppTitle'>Пользователи</label>
+						</span>
+						<div class='ipsGrid ipsGrid_collapsePhone'>
+							<div class='ipsGrid_span4'>
+								
+									<h3 class="ipsType_reset ipsType_large cStreamForm_title">Регистрация</h3>
+									<ul class="ipsSideMenu_list ipsSideMenu_withRadios ipsSideMenu_small ipsType_normal ipsSpacer_top ipsSpacer_half" role="radiogroup" data-ipsSideMenu data-ipsSideMenu-type="radio" data-ipsSideMenu-responsive="false" data-filterType='joinedDate'>
+										
+											<li>
+												<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='any'>
+													<input type="radio" name="joinedDate" value="any" checked id="elRadio_joinedDate_any">
+													<label for='elRadio_joinedDate_any' id='elField_joinedDate_label_any'>Все</label>
+												</span>
+											</li>
+										
+											<li>
+												<span class='ipsSideMenu_item ' data-ipsMenuValue='day'>
+													<input type="radio" name="joinedDate" value="day"  id="elRadio_joinedDate_day">
+													<label for='elRadio_joinedDate_day' id='elField_joinedDate_label_day'>Последние 24 часа</label>
+												</span>
+											</li>
+										
+											<li>
+												<span class='ipsSideMenu_item ' data-ipsMenuValue='week'>
+													<input type="radio" name="joinedDate" value="week"  id="elRadio_joinedDate_week">
+													<label for='elRadio_joinedDate_week' id='elField_joinedDate_label_week'>Последняя неделя</label>
+												</span>
+											</li>
+										
+											<li>
+												<span class='ipsSideMenu_item ' data-ipsMenuValue='month'>
+													<input type="radio" name="joinedDate" value="month"  id="elRadio_joinedDate_month">
+													<label for='elRadio_joinedDate_month' id='elField_joinedDate_label_month'>Последний месяц</label>
+												</span>
+											</li>
+										
+											<li>
+												<span class='ipsSideMenu_item ' data-ipsMenuValue='six_months'>
+													<input type="radio" name="joinedDate" value="six_months"  id="elRadio_joinedDate_six_months">
+													<label for='elRadio_joinedDate_six_months' id='elField_joinedDate_label_six_months'>Последние 6 месяцев</label>
+												</span>
+											</li>
+										
+											<li>
+												<span class='ipsSideMenu_item ' data-ipsMenuValue='year'>
+													<input type="radio" name="joinedDate" value="year"  id="elRadio_joinedDate_year">
+													<label for='elRadio_joinedDate_year' id='elField_joinedDate_label_year'>Последний год</label>
+												</span>
+											</li>
+										
+											<li>
+												<span class='ipsSideMenu_item ' data-ipsMenuValue='custom'>
+													<input type="radio" name="joinedDate" value="custom"  id="elRadio_joinedDate_custom">
+													<label for='elRadio_joinedDate_custom' id='elField_joinedDate_label_custom'>Кастом</label>
+												</span>
+											</li>
+										
+										<li class='ipsGrid ipsGrid_collapsePhone cStreamForm_dates ipsAreaBackground_light ipsPad_half ipsJS_hide' data-role="dateForm">
+											<div class='ipsGrid_span6'>
+												<h4 class='ipsType_minorHeading'>Начало</h4>
+												<input type='date' name='joinedDateCustom[start]' data-control='date' data-role='start' value=''>	
+											</div>
+											<div class='ipsGrid_span6'>
+												<h4 class='ipsType_minorHeading'>Конец</h4>
+												<input type='date' name='joinedDateCustom[end]' data-control='date' data-role='end' value=''>
+											</div>
+										</li>
+									</ul>
+									<hr class='ipsHr ipsSpacer_both ipsResponsive_showPhone ipsResponsive_block'>
+								
+							</div>
+							<div class='ipsGrid_span8' data-role='searchFilters' id='elSearchFiltersMembers'>
+								<div class='ipsGrid ipsGrid_collapsePhone'>
+									<div class='ipsGrid_span6'>
+										
+											<h3 class="ipsType_reset ipsType_large cStreamForm_title">Группа</h3>
+											<ul class="ipsSideMenu_list ipsSideMenu_withChecks ipsSideMenu_small ipsType_normal ipsSpacer_top ipsSpacer_half" data-ipsSideMenu data-ipsSideMenu-type="check" data-ipsSideMenu-responsive="false" data-filterType='group'>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='6'>
+															<input type="checkbox" name="group" value="6" checked id="elCheck_group_6">
+															<label for='elCheck_group_6' id='elField_group_label_6'>Администратор</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='15'>
+															<input type="checkbox" name="group" value="15" checked id="elCheck_group_15">
+															<label for='elCheck_group_15' id='elField_group_label_15'>Главный TikTor'er</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='24'>
+															<input type="checkbox" name="group" value="24" checked id="elCheck_group_24">
+															<label for='elCheck_group_24' id='elField_group_label_24'>Главный Модератор</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='10'>
+															<input type="checkbox" name="group" value="10" checked id="elCheck_group_10">
+															<label for='elCheck_group_10' id='elField_group_label_10'>Главный Ютубер</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='8'>
+															<input type="checkbox" name="group" value="8" checked id="elCheck_group_8">
+															<label for='elCheck_group_8' id='elField_group_label_8'>Куратор</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='12'>
+															<input type="checkbox" name="group" value="12" checked id="elCheck_group_12">
+															<label for='elCheck_group_12' id='elField_group_label_12'>Модератор</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='19'>
+															<input type="checkbox" name="group" value="19" checked id="elCheck_group_19">
+															<label for='elCheck_group_19' id='elField_group_label_19'>Модератор ивентов</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='4'>
+															<input type="checkbox" name="group" value="4" checked id="elCheck_group_4">
+															<label for='elCheck_group_4' id='elField_group_label_4'>Основатель</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='11'>
+															<input type="checkbox" name="group" value="11" checked id="elCheck_group_11">
+															<label for='elCheck_group_11' id='elField_group_label_11'>Старший Модератор</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='14'>
+															<input type="checkbox" name="group" value="14" checked id="elCheck_group_14">
+															<label for='elCheck_group_14' id='elField_group_label_14'>Техническая Поддержка</label>
+														</span>
+													</li>
+												
+													<li>
+														<span class='ipsSideMenu_item ipsSideMenu_itemActive' data-ipsMenuValue='3'>
+															<input type="checkbox" name="group" value="3" checked id="elCheck_group_3">
+															<label for='elCheck_group_3' id='elField_group_label_3'>Участник</label>
+														</span>
+													</li>
+												
+											</ul>
+										
+	
+										
+										
+										<hr class='ipsHr ipsSpacer_both ipsResponsive_showPhone ipsResponsive_block'>
+									</div>
+									<div class='ipsGrid_span6'>
+										
+										
+										
+											
+												
+											
+												
+											
+												
+											
+											
+	
+											
+
+											
+
+											<h3 class="ipsType_reset ipsType_large cStreamForm_title ipsSpacer_bottom ipsSpacer_half">About Me</h3>
+											<div class='ipsFieldRow_fullWidth'>
+												
+
+
+	<input
+		type="text"
+		name="core_pfield_1"
+        
+		id="elInput_core_pfield_1"
+		
+		
+		
+		
+		
+		
+		
+	>
+	
+	
+	
+
+											</div>
+											
+											
+												
+									</div>			
+								</div>			
+							</div>
+						</div>
+					</div>
+				</div>
+			
+		</section>
+		<div class='ipsBorder_top ipsPadding cSearchFiltersSubmit'>
+			<ul class='ipsToolList ipsToolList_horizontal ipsClearfix'>
+				<li class='ipsPos_right'>
+					<button type="submit" class="ipsButton ipsButton_primary ipsButton_medium ipsButton_fullWidth" data-action="updateResults">
+						
+							Поиск контента
+						
+					</button>
+				</li>
+				<li class='ipsPos_right'>
+					<button type="button" class="ipsButton ipsButton_link ipsButton_medium ipsButton_fullWidth " data-action="cancelFilters">Отмена</button>
+				</li>
+			</ul>
+		</div>
+	</div>
+</form>
+	</div>
+
+	<div id="elSearch_main" class='ipsSpacer_top' data-role='filterContent'>
+		
+			
+
+<div data-controller='core.front.search.results' data-term='[]' data-role="resultsArea" class='ipsResponsive_pull'>
+	
+
+<div class='ipsBox ipsMargin_bottom'>
+	<p class='ipsType_sectionTitle'>Найдено: 3 результата</p>
+	
+	<div class="ipsButtonBar ipsPad_half ipsClearfix ipsClear">
+		
+		
+			<ul class="ipsButtonRow ipsPos_right ipsClearfix">
+				<li>
+				    
+					<a href="#elSortByMenu_menu" id="elSortByMenu_search_results" data-role="sortButton" data-ipsMenu data-ipsMenu-activeClass="ipsButtonRow_active" data-ipsMenu-selectable="radio">Сортировка <i class="fa fa-caret-down"></i></a>
+					
+					<ul class="ipsMenu ipsMenu_auto ipsMenu_withStem ipsMenu_selectable ipsHide" id="elSortByMenu_search_results_menu">
+						
+						    
+							    <li class="ipsMenu_item" data-sortDirection='desc'><a href="https://f.reallyworld.me/search/?tags=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0&amp;updated_after=any&amp;sortby=newest">Дата</a></li>
+							    <li class="ipsMenu_item ipsMenu_itemChecked" data-sortDirection='desc'><a href="https://f.reallyworld.me/search/?tags=%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0&amp;updated_after=any&amp;sortby=relevancy">Соответствие</a></li>
+						    
+						
+					</ul>
+				</li>	
+			</ul>
+		
+	</div>
+	
+</div>
+
+
+	<ol class="ipsStream ipsList_reset " data-role='resultsContents' >
+		
+			
+				
+
+<li class='ipsStreamItem ipsStreamItem_contentBlock ipsStreamItem_expanded ipsAreaBackground_reset ipsPad  ' data-role='activityItem' data-timestamp='1706870703'>
+	<div class='ipsStreamItem_container ipsClearfix'>
+		
+			
+			<div class='ipsStreamItem_header ipsPhotoPanel ipsPhotoPanel_mini'>
+				
+					<span class='ipsStreamItem_contentType' data-ipsTooltip title='Тема'><i class='fa fa-comments'></i></span>
+				
+				
+
+	<a href="https://f.reallyworld.me/profile/56-angelforch/" rel="nofollow" data-ipsHover data-ipsHover-target="https://f.reallyworld.me/profile/56-angelforch/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_mini" title="Перейти в профиль AngelForch">
+		<img src='//s3.reallyworld.me/monthly_2022_12/477627652_chainsaw-man-makima(3).thumb.gif.2911c041ac532df227810dac8d07ee70.gif' alt='AngelForch' loading="lazy">
+	</a>
+
+				<div class=''>
+					
+					<h2 class='ipsType_reset ipsStreamItem_title ipsContained_container '>
+						
+						
+								<span>
+
+	<a href="https://f.reallyworld.me/tags/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0/" title="Найти другой контент с тегом 'правила'" class='ipsTag_prefix' rel="tag" data-tag-label='правила'><span>правила</span></a>
+</span>
+						
+						<span class='ipsType_break ipsContained'>
+							<a href='https://f.reallyworld.me/topic/224776-%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-reallyworld-%D0%BE%D1%82-18032026/?do=findComment&amp;comment=485898' data-linkType="link" data-searchable> Новая редакция правил проекта ReallyWorld [от 18.03.2026]</a>
+						</span>
+						
+					</h2>
+					
+						<p class='ipsType_reset ipsStreamItem_status ipsType_blendLinks'>
+							
+<a href='https://f.reallyworld.me/profile/56-angelforch/' rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target='https://f.reallyworld.me/profile/56-angelforch/?do=hovercard' title="Перейти в профиль AngelForch" class="ipsType_break"><span style='color:#ff4444'>AngelForch</span></a> опубликовал тема в <a href='https://f.reallyworld.me/forum/8-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0-%D0%B3%D1%80%D0%B8%D1%84%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B5-%D0%B2%D1%8B%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-reallyworld/'>Правила режима &quot;Гриферское выживание&quot; - ReallyWorld</a>
+						</p>
+					
+					
+						
+					
+				</div>
+			</div>
+			
+				<div class='ipsStreamItem_snippet ipsType_break'>
+					
+					 	
+
+	<div class='ipsType_richText ipsContained ipsType_medium'>
+		<div data-searchable data-findTerm>
+			1. Общие положения.
+ 
+
+
+	    1.1 Данный свод правил составлен представителем проекта ReallyWorld и действителен на всех игровых режимах проекта ReallyWorld. Незнание правил не освобождает нарушителя от ответственности, а также может усугубить наказание.
+ 
+
+
+	    1.2 Проект ReallyWorld - комплекс серверов, расположенных по адресам: mc.reallyworld.ru mc.playrw.ru mc.reallyworld.me mc.reallyworld.online mc.reallyworld.org. Все остальные домены таковыми не являются. Регистрируясь на нашем проекте, вы автоматически принимаете данные правила, а также правила других режимов.
+ 
+
+
+	    1.3 Правила могут быть изменены без явного оповещения основной аудитории проекта. При значительных изменениях правил, на форуме проекта отображается объявление.
+ 
+
+
+	    1.4 Решения и действия главной администрации (MrDomer, KondrMS, _TheUuni_, CakyraSun, AngelForch, Shukurinay) не обсуждаются и не поддаются разжалованию. Главная администрация вправе выдавать наказания вне рамок данных правил.
+ 
+
+
+	    1.5 Администрация сервера не выдаёт игровые ресурсы/компенсации за их потерю в результате кика сервера, лагов/багов, а также действия игроков, использующие запрещённое ПО (читы).
+ 
+
+
+	    1.6 Продажа, взломы, попытки взломов, передачи аккаунтов, покупки аккаунтов в обход официального сайта, распространение данных игроков, вред серверу, а так же продажи\покупки чего либо за реальную валюту - строго запрещены. Наказание - отключение всех аккаунтов без возможности приобрести разбан. Соучастие, содействие, совместная игра с нарушителями так же попадают под это правило. Аккаунты с которых был нанесен серьезный вред проекту - не подлежат восстановлению, даже если аккаунт был в тот момент взломан или добровольно передан или продан. Ответственность несет владелец аккаунта, независимо от того, кто совершал действия под данным аккаунтом. 
+ 
+
+
+	2. Правила регистрации.
+ 
+
+
+	    2.1 Никнейм пользователя должен быть корректным. Некорректным можно назвать любой ник, нарушающий закрепленные правила, а также: [блокировка аккаунта; для сменённых - предупреждение, затем блокировка] 
+	        2.1.1 Никнейм, похожий на никнейм высшей Администрации (исключение – никнеймы ютуберов проекта). 
+	        2.1.2 Никнейм, сексуального, аморального содержания (название половых органов, процессов и пр.) 
+	        2.1.3 Никнейм, оскорбляющий никнейм другого игрока. 
+	        2.1.4 Никнейм, содержащий названия запрещенных ПО (пример: Celestial777). 
+	        2.1.5 Никнейм, содержащий грубые матерные слова. 
+	        
+ 
+
+
+	    2.2 При покупке платных дополнительных возможностей (групп), кейсов, рилликов, предоставленный системой чек необходимо сохранить.
+ 
+
+
+	    2.3 При утере/взломе аккаунта, необходимо обратиться к техподдержке. Если ваш аккаунт был привязан, вы можете восстановить его самостоятельно. Без электронного чека в оказании услуги в восстановлении будет отказано. Повторную отправку чека проект не предоставляет в целях безопасности. Ссылка на техподдержку проекта - https://vk.com/reallyworld_tech  
+	        2.3.1 Безопасность аккаунта не гарантируется проектом, процедура по обеспечению безопасности полностью лежит на плечах игрока, и в случае утери аккаунта, администрация в праве отказать в восстановлении аккаунта, а также может полностью обнулить аккаунт и заблокировать если с аккаунта нанесли серьезный вред проекту и его интеллектуальным правам.
+ 
+
+
+	3. Приобретение платных услуг.
+ 
+
+
+	    3.1 Игра на проекте не подразумевает платы за использование ресурсов ReallyWorld.
+ 
+
+
+	    3.2 Игрок вправе добровольно оплатить определённую сумму проекту за внутриигровую услугу в одностороннем порядке.
+ 
+
+
+	    3.3 При ошибке платежа, либо отсутствия внутриигровой услуги после оплаты, необходимо обращаться в техподдержку при наличии электронного чека который приходит на указанную почту. Без электронного чека в оказании услуги в восстановлении будет отказано. Повторную отправку чека проект не предоставляет в целях безопасности. Чек необходимо сохранять в момент оплаты или найти на электронной почте. 
+ 
+
+
+	    3.4 Возврата средств за покупки у нас нету, так как ReallyWorld не является коммерческой организацией и все покупки являются добровольными пожертвованиями на развитие сервера.
+ 
+
+
+	    3.6 Покупка платных групп не даёт привилегии на игнорирование/нарушение данных правил.
+ 
+
+
+	4. Внутриигровое общение.
+ 
+
+
+	    4.1 Запрещено флудить, отправлять больше 2-ух похожих по смыслу, или одинаковых сообщения подряд (2 сообщения можно, 3 нельзя) (за одну минуту) [мут на 4 часа] 
+	        4.1.1 Запрещено согласовывать с другими игроками или использовать свои твинки для отправки одного и того же сообщения в короткий промежуток времени, иными словами, обходить наказание за флуд, используя третьи аккаунты. [мут каждому участник на 4 часа] 
+	        4.1.2 Запрещено использовать объявления для обхода наказания за флуд (использовать 2 /bc и сообщение в глобал, или наоборот, 2 сообщения и 1 /bc) [мут на 6 часов]
+ 
+
+
+	    4.2 Запрещено флудить символами, т.е. использовать комбинации бессмысленных символов, по типу "!!!!!!!!!!!!!!!!", или же смеха. [мут на 4 часа, более 10 символов] 
+	        4.2.1 Злоупотребление капсом, если в предложении (состоящем не менее чем из 3-х слов) - больше 50% написано в Caps'е. [мут на 4 часа]
+ 
+
+
+	    4.3 Запрещено организовывать флуд опросами, по типу "отправьте + в чат". Исключение - просьба приютить/продать или обменять ресурсы. Также исключениями из этого правила являются сообщения следующего типа: “кто примет в клан + в чат/кто дуэль + в чат/кто выживать вместе+ в чат. [мут на 4 часа] 
+	        4.3.1 Если при организации флуда, на ваше сообщение ответило 6 и более человек, то вам выдаётся мут на 6 часов.
+ 
+
+
+	    4.4 Неадекватное поведение, чрезмерные оскорбления и агрессия. [мут на 12 часов] 
+	        4.4.1 Оскорбления, унижения, угрозы к участникам сервера, игрокам (даже без указания конкретного игрока/ Упоминание/затрагивание расы - исключение). [мут на 4 часа] 
+	        4.4.2 Злоупотребление нецензурной лексикой. [мут на 3 часа] 
+	        4.4.3 Аморальное поведение, темы для совершеннолетних. [мут на 3 часа] 
+	        4.4.4Призывы к суициду [мут на 6 часов]
+ 
+
+
+	   4.5 Оскорбление проекта, унижение проекта, оскорбительные названия. Любой вид чата. [Бан на 30 дней] 
+	        4.5.1 Публичная критика проекта в общем чате. [мут на 3 дня]
+ 
+
+
+	    4.6 Выпрашивание снятия, выдачи наказаний у Администрации. Выпрашивание у MrDomer - исключение.  [мут на 2 часа]  
+	        4.6.1 Выпрашивание ресурсов у персонала проекта. Выпрашивание у MrDomer - исключение.  [мут на 1 час]
+ 
+
+
+	    4.7 Дезинформация игроков проекта неофициальной информацией, внутриигровой информацией. "Скоро вайп" - исключение. [мут на 12 часов /  4 дня] 
+	        4.7.1 Вне-игровой обман игроков. Например, сочетаниями клавиш Alt+F4 или зажатием клавиш F3 + C . [мут на 6 часов]
+ 
+
+
+	    4.8 Запрещено упоминание сторонних проектов ресурсов, групп, соцсетей и подобного. [мут 1 день] Обход правила: [мут на 3 дня] 
+	        4.8.1 Любое упоминание Discord/Telegram-контактов. Исключение: личные сообщения, локальный чат с модератором. [бан на 2 дня] 
+	        4.8.2 Реклама сторонних проектов (обход данного правила) Любой вид чата. [Бан перманентно] 
+	        4.8.3 Реклама в Личных сообщениях, попытка обойти наказание в глобальном чате. [бан на 60 дней] 
+	        4.8.4 Распространение вредоносных ссылок (скримеры, стиллеры, платные краткие ссылки) [бан на 14 дней]
+ 
+
+
+	    4.9 Оскорбление родителей, некорректное обращение к родителям любого игрока, оскорбительные упоминания [мут на 5 дней за некорректное упоминание, на 15 дней - за оскорбление] 
+	        4.9.1 Оскорбление своих родителей [мут  5 дней]
+ 
+
+
+	    4.10 Затрагивание политики, политическая агитация. [бан на 3 дня / 7 дней] или [мут на 2 дня]
+ 
+
+
+	    4.11 Выдача себя за администрацию проекта. [бан на 3 дня] 
+	        4.11.1  Угрозы баном/киком/мутом [бан на 12 часов]
+ 
+
+
+	    4.12 Оскорбление модерации и администрации. Любой вид чата. [бан на 5 / 15 дней] 
+	        4.12.1 Оскорбление родных администрации. Любой вид чата [бан на 20 дней] 
+	        4.12.2 Шутки или рофлы в сторону администрации, состава проекта. [бан на 2 дня] 
+	        4.12.3 Неуважительное/неадекватное общение с администрацией. [мут на 12 часов] 
+	        4.12.4 Угроза администрации снятием, угроза наказанием. [мут на 4 часа]
+ 
+
+
+	    4.13 Оскорбление ютуберов проекта. Любой вид чата. [бан  на 5 / 15 дней] 
+	        4.13.1 Шутки или рофлы в сторону ютуберов проекта [бан на 2 дня] 
+	       4.13.2 Неадекватное общение с ютуберами проекта [мут на 12 часов] 
+	        4.13.3 Оскорбление родных ютуберов. Любой вид чата [бан на 20 дней] 
+ 
+
+
+	    4.14 Пропаганда нацизма/расизма, табакокурения, наркотиков, оружия. [бан на 3 дня] 
+	        4.14.1 Пропаганда терроризма. [бан на 7 дней]
+ 
+
+
+	    4.15 Бартер между играми. [бан на 4 дня]
+ 
+
+
+	    4.16 Распростронение личных данных игроков (доксинг, сватинг) Угрозы также сюда относятся.  [бан на 30 дней / Отключение аккаунта] 
+	        4.16.1 Доксинг, сватинг и подобные нарушения в сторону сотрудника сервера [отключение аккаунта]
+ 
+
+
+	    4.17 Провокация игроков на нарушение правил. [бан на 2 дня / 4 дня]
+ 
+
+
+	    4.18 Любое упоминание денежных операций с реальной валютой любой размерности. [мут на 2 дня]
+ 
+
+
+	    4.19 Музыка/посторонние звуки (кроме голоса игрока) в голосовой чат [мут на 6 часов] 
+	    4.20 Мошенничество, связанное с реальной жизнью. Любой вид чата  [бан на 15 дней] 
+	   4.21 Оскорбление чувств верующих  [бан на 3 дня]
+ 
+
+
+	5. Запреты насчет использования различного программного обеспечения которое дает нелегальное преимущество над игроками. 
+ 
+
+
+	5.2 Использование вредоносного, читерского ПО, получение преимущества над игроками. [бан на 50 дней] + снос основного дома + возможное отключение аккаунта (на усмотрение администрации).   
+	        5.2.1 Совместная игра с игроком, нарушивший пункт 5.2. [бан на 47  дней] 
+	        5.2.2 Признание на проверке. [бан на 46 дней] 
+	        5.2.3 Признание в наличии читов (В любом виде чата) [бан на 10  дней] 
+	        5.2.4 Обход блокировки аккаунта. Считается вход с любого аккаунта, после уже имеющиеся блокировки. Любые попытки обойти правило 5.2.4 будут квалифицироваться как обход бана. [бан на 70 дней]  
+	        5.2.5 Читы удалены менее 14 дней назад [бан на 50  дней]  
+	        5.2.5.1 Запрещено хранить у себя Читы, любое хранение Читов. [бан на 50 дней] 
+	        5.2.6 Использование Auto-копателей или лесорубов. [бан на 5 дней] 
+	        5.2.7 Использование ботов, макросов, плагинов позволяющих автоматизировать сложные игровые процессы. [бан на 15 дней] Единственный пример: бот казино с фармом валюты. 
+	        5.2.8 Неадекватное поведение на проверке. Сюда относятся различные фейк папки с названиями читов, шутки рофлы в сторону администрации, попытка выпросить разбан или что бы не банили, вопросы не по теме проверки. [бан на 50  дней]  
+	       5.2.9 Использование виртуальных машин при проверке, различные манипуляции с обязательными программами для проверки, доступом к локальным дискам (ничего из этого не открывается, пишет администратор ограничил доступ, просит пин код, родительский контроль, и.т.д) - [бан на 50  дней] (попытка обхода проверки) 
+	        5.2.10 Использование макросов, запрещённых модов, кликеров (кроме фармилок).[бан на 5 дней / 7 дней / 15 дней / 30 дней / 50 дней] 
+	        5.2.11 Использование .bat (батников) на чистку. [бан на 50 дней]. 
+	        5.2.11.1 Запрещено хранить у себя .bat (батники) на очистку. [бан на 20 дней]
+ 
+
+
+	Список запрещенных модов:
+ 
+
+
+	
+		
+			Любые модификации, которые являются интерпретацией чит-функции
+		 
+	
+
+
+
+	 
+ 
+
+
+	
+		
+			ElytraSwap - [бан на 5 дней]
+		 
+	
+	
+		
+			ArmorHotSwap - [бан на 5 дней]
+		 
+	
+	
+		
+			Slippery Mod - [бан на 50 дней]
+		 
+	
+	
+		
+			StepUp Mod - [бан на 30 дней]
+		 
+	
+	
+		
+			AFK-Fish Mod - [бан на 5 дней]
+		 
+	
+	
+		
+			InvMove - [бан на 7 дней]
+		 
+	
+	
+		
+			Inventory Totem - [бан на 50 дней]
+		 
+	
+	
+		
+			TopkaAutoBuy v1, v2 - [бан на 7 дней]
+		 
+	
+	
+		
+			GoProne - [бан на 15 дней]
+		 
+	
+	
+		
+			CleanCut - [бан на 15 дней]
+		 
+	
+	
+		
+			Grass Bypass - [бан на 15 дней]
+		 
+	
+	
+		
+			TopkaCasino - [бан на 15 дней]
+		 
+	
+
+
+
+	Моды позволяющие изменять хитбоксы любых предметов (стойки и т.д.) - 15d бана 
+ 
+
+
+	Список запрещенных модов которые расцениваются как читы (50 дней бана):
+ 
+
+
+	        Любые модификации, которые являются интерпретацией чит-функции
+ 
+
+
+	
+		
+			Aim Assistance
+		 
+	
+	
+		
+			Auto Look
+		 
+	
+	
+		
+			Zergatul.cheatutils
+		 
+	
+	
+		
+			DiamondSim
+		 
+	
+	
+		
+			X-ray Mod
+		 
+	
+	
+		
+			Chest Locator
+		 
+	
+	
+		
+			ChestESP
+		 
+	
+	
+		
+			Entity/Player X-Ray
+		 
+	
+	
+		
+			Spawner Locator
+		 
+	
+	
+		
+			AutoAttack
+		 
+	
+	
+		
+			InventoryProfilesNext
+		 
+	
+	
+		
+			Baritone/Fabritone
+		 
+	
+	
+		
+			NoClipFlyMod
+		 
+	
+	
+		
+			FreeCam
+		 
+	
+	
+		
+			PlayerHighlighter
+		 
+	
+	
+		
+			ClickCrystal 1.19.4 / 1.16.5
+		 
+	
+	
+		
+			AutoClicky
+		 
+	
+
+
+
+	6. Игровой процесс и прочее.
+ 
+
+
+	    6.1 Запрещено причинение вреда проекту: заливы, лаг-машины, багоюз, дюпы.   
+	        6.1.1 Создание заливов и использование багов сервера [бан на 25 дней] 
+	        6.1.1.2 Багоюз [бан на 15 дней] 
+	        6.1.2 Создание лаг машин и всего того, что может нанести вред работоспособности сервера [отключение аккаунта] 
+	       6.1.3 Запрещено строительство ловушек без возможности выхода за счёт ограничений, выдвинутых сервером. Например, использование стоек для брони, рамок, снега и песка душ. [бан на 25 дней + снос дома/части дома в регионе, котором находилась ловушка] 
+	       6.1.4 Использование и распространение дюпов [отключение аккаунта] 
+	       6.1.5 Помеха работе персонала. Например, "Я по рофлу написал спек" [Бан на 6 часов]
+ 
+
+
+	    6.2. Флуд командами. Например, /pay Gallohad 1 (более 12 раз) [кик, далее бан на 12 часов]
+ 
+
+
+	    6.3 Некорректный текст, нарушающий правила чата на табличках, регионах, книгах. [бан на 5 / 15 /  30 дней]
+ 
+
+
+	    6.4 Запрещено подавать жалобу на высшую администрацию с оскорблениями. [Бан на 5 дней] 
+	       
+ 
+
+
+	    6.5 Запрещена реклама, продажа, распространение читов, магазинов, дискорд каналов, групп которые связаны с продажей, взломом, обменом ресурсов.  [перманентная блокировка аккаунта]
+ 
+
+
+	    6.6 Создание кланов с нарушением правил чата (оскорбления, аморальное содержание, политический контекст, пропаганда чего-либо).  [удаление клана, блокировка аккаунта основателя (не лидера) клана на 15 дней]  
+	    6.7 Помеха проведению проверки. [Бан на 10 дней] 
+	 
+ 
+
+
+	7. Права модерации на проверке.
+ 
+
+
+	    7.1 Модерация имеет право вызвать через Anydesk, проверка производится только по регламенту reallyworld.ru/anydesk. 
+	      7.1.1 Модерация не имеет право просить полный доступ в Anydesk. Только доступ к мышке и клавиатуре.
+ 
+
+
+	    7.2 Проверка проводится исключительно через компьютер, никаких телефонов. Модерация не имеет право скидывать различные программы со своего компьютера. Все программы для проверки на читы скачиваются самостоятельно в браузере. 
+	Обязательными есть: SystemInformer, Everything, RecentFilesView ShellbagAnalyzer, RegScanner, JournalTrace 
+	Необязательные, разрешенные для использования на проверках: Recaf, JD-gui, JumplistsView, BrowsersDownloadsView, WinPrefetchView, Recuva. 
+	Скачивайте только с официальных сайтов или GitHub по первой ссылке.
+ 
+
+
+	    7.3 Модераторы с повышенным доверием (moder+) и выше по должности имеют право проверить ваш FunPay, и другие сайты на которых можно размещать ресурсы за реальную валюту.  
+	  7.4 Проверка производится только через программу Anydesk. Скачивать программы для проверок нужно только с официального сайта, модерация не имеет право скидывать вам файл и просить его скачать
+ 
+
+
+	8. Правила для донатеров.
+ 
+
+
+	    8.1 Использование /bc не по назначению, нарушение правил в пунктах 4 раздела. [бан от 1 до 4 дней] 
+	    8.2 Кастомный префикс должен соответствовать всем правилам сервера. Запрещено создавать префиксы оскорбительного характера, а также префиксы с помощью которых можно выдавать себя за администрацию, например: Helper, Moder, Admin, Owner, Deweloper, Support и.т.д. После покупки кастомного префикса, он должен пройти модерацию и после этого перейдет в ваше распоряжение. В случае отказ - вам не вернут риллики, делайте префиксы в пределах разумного. Совет от администрации - думайте изначально над созданием адекватного префикса и не нужно ставить себе цель, оскорбить кого то с помощью данной услуги.  [Отказ в выдаче кастомного префикса]
+		</div>
+	</div>
+
+
+					
+				</div>
+				<ul class='ipsList_inline ipsStreamItem_meta ipsGap:1'>
+					<li class='ipsType_light ipsType_medium'>
+						
+						<i class='fa fa-clock-o'></i> <time datetime='2024-02-02T10:45:03Z' title='02/02/24 10:45' data-short='2 г'>2 февраля, 2024</time>
+						
+					</li>
+					
+					
+						
+							<li>
+
+
+	<div class='ipsReactOverview ipsReactOverview_small ipsType_light'>
+		<ul>
+			<li class='ipsReactOverview_repCount'>
+				214
+			</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Like">
+					
+							<img src='//s3.reallyworld.me/reactions/react_like.png' alt="Like">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Thanks">
+					
+							<img src='//s3.reallyworld.me/reactions/react_thanks.png' alt="Thanks">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Sad">
+					
+							<img src='//s3.reallyworld.me/reactions/react_sad.png' alt="Sad">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Confused">
+					
+							<img src='//s3.reallyworld.me/reactions/react_confused.png' alt="Confused">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Haha">
+					
+							<img src='//s3.reallyworld.me/reactions/react_haha.png' alt="Haha">
+					
+						</span>
+					
+				</li>
+			
+		</ul>
+	</div>
+</li>
+						
+					
+					
+				</ul>
+			
+		
+	</div>
+</li>
+			
+		
+			
+				
+
+<li class='ipsStreamItem ipsStreamItem_contentBlock ipsStreamItem_expanded ipsAreaBackground_reset ipsPad  ' data-role='activityItem' data-timestamp='1706870242'>
+	<div class='ipsStreamItem_container ipsClearfix'>
+		
+			
+			<div class='ipsStreamItem_header ipsPhotoPanel ipsPhotoPanel_mini'>
+				
+					<span class='ipsStreamItem_contentType' data-ipsTooltip title='Тема'><i class='fa fa-comments'></i></span>
+				
+				
+
+	<a href="https://f.reallyworld.me/profile/56-angelforch/" rel="nofollow" data-ipsHover data-ipsHover-target="https://f.reallyworld.me/profile/56-angelforch/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_mini" title="Перейти в профиль AngelForch">
+		<img src='//s3.reallyworld.me/monthly_2022_12/477627652_chainsaw-man-makima(3).thumb.gif.2911c041ac532df227810dac8d07ee70.gif' alt='AngelForch' loading="lazy">
+	</a>
+
+				<div class=''>
+					
+					<h2 class='ipsType_reset ipsStreamItem_title ipsContained_container '>
+						
+						
+								<span>
+
+	<a href="https://f.reallyworld.me/tags/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0/" title="Найти другой контент с тегом 'правила'" class='ipsTag_prefix' rel="tag" data-tag-label='правила'><span>правила</span></a>
+</span>
+						
+						<span class='ipsType_break ipsContained'>
+							<a href='https://f.reallyworld.me/topic/224773-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%84%D0%BE%D1%80%D1%83%D0%BC%D0%B0-reallyworld/?do=findComment&amp;comment=485890' data-linkType="link" data-searchable> Правила форума ReallyWorld.</a>
+						</span>
+						
+					</h2>
+					
+						<p class='ipsType_reset ipsStreamItem_status ipsType_blendLinks'>
+							
+<a href='https://f.reallyworld.me/profile/56-angelforch/' rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target='https://f.reallyworld.me/profile/56-angelforch/?do=hovercard' title="Перейти в профиль AngelForch" class="ipsType_break"><span style='color:#ff4444'>AngelForch</span></a> опубликовал тема в <a href='https://f.reallyworld.me/forum/6-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%84%D0%BE%D1%80%D1%83%D0%BC%D0%B0/'>Правила форума.</a>
+						</p>
+					
+					
+						
+					
+				</div>
+			</div>
+			
+				<div class='ipsStreamItem_snippet ipsType_break'>
+					
+					 	
+
+	<div class='ipsType_richText ipsContained ipsType_medium'>
+		<div data-searchable data-findTerm>
+			1. Основное положение.
+	    1.1. Данный свод правил обязателен к ознакомлению перед регистрацией.
+	    1.2. Вы автоматически соглашаетесь с данными правилами, зарегистрировавшись на нашем форуме.
+	    1.3. Незнание правил не освобождает нарушителя от ответственности.
+	    1.4. Правила могут быть изменены в любой момент, без предупреждения аудитории.
+	    1.5. Главная администрация имеет право выносить любой вердикт, не опираясь на данный документ.
+	    1.6 Обман администрации на форуме - блокировка аккаунта на 40 дней
+	2. Регистрация на форуме.
+	    2.1. Администрация форума не обязует, но рекомендует использовать свой настоящий никнейм в качестве логина при регистрации.
+	    2.2. К регистрации не допускаются аккаунты с некорректными логинами.
+	        2.2.1 Логины, похожие на ники или логин Администраторов.
+	        2.2.2 Логины, содержащие в себе нецензурные выражения/брать (на любом языке).
+	        2.2.3 Логины, содержащие в себе аморальное значение.
+	    2.3. Администрация в праве заблокировать/удалить аккаунт с некорректным никнеймом (см. 2.2.1 - 2.2.3), или никнеймом, не являющимся смысловым (набор букв/цифр).
+	    2.4. При регистрации рекомендуется использовать надёжный пароль, а также указывать настоящую почту.
+	    2.5. Форум и администраторы форума имеют право рассылать информацию об обновлениях тем, на которые подписан участник, на его почту.
+	    2.6. Участник в праве отказаться от любой рассылки на форуме.
+	    2.7. Администрация не несёт ответственность за утерянный форумный аккаунт.
+	3. Комментирование тем.
+	    3.1. Форум - место общения и активных обсуждений. При комментировании темы, просьба соблюдать нижеприведённые правила.
+	    3.2. Комментарий не должен содержать в себе некорректного контекста, таковым считаются:
+	        3.2.1 оскорбления в адрес участника; необоснованная критика; [блокировка комментариев на 1 день, x2 при рецидиве]
+	        3.2.2 унижение, создание нацеленной группы людей против данного участника, инициация скандалов и разборок; [блокировка комментариев на 3 дня, x2 при рецидиве]
+	        3.2.3 реклама серверов, веб-сайтов, любого контента, не связанного с ReallyWorld (видео-доказательства таковыми не являются); [блокировка аккаунта на 3 месяца]
+	        3.2.4 дискриминация, нацизм, пропаганда любых наркотических, одурманивающих веществ; [блокировка комментариев на 1 неделю]
+	        3.2.5 аморальный контекст, ссылки на источники категории 18+, шок-контет, скримеры и прочее [блокировка комментариев на 1 месяц, x2 при рецидиве]
+	        3.2.6 ответ не по теме, не по заданному вопросу, бессмысленные предложения, флуд, gif- и прочие бессмысленные изображения и прочее; [блокировка комментариев на 3 дня]
+	    3.3. Не используйте монотонный цветной текст (не стандартный); огромный, заголовочный размер; нечитабельные шрифты; любые иные функции редактора, усложняющий прочтение комментария [блокировка комментариев на 3 дня]
+	    3.4. Администрация форума в праве считать любой комментарий - некорректным, а также удалять их.
+	    3.5. Запрещено комментировать темы содержанием служебных сообщений Администрации ("отказано", "одобрено"). Также Администрация может заблокировать доступ за ответы и вынесение решения от её лица простыми участниками форума. [блокировка публикации на 2 недели]
+	4. Создание тем.
+	    4.1. Форум обеспечивает участников функцией создания тем в некоторых разделах (например, заявки в состав проекта, либо же в YouTube-сотрудничество).
+	    4.2. При создании темы соблюдайте следующие правила:
+	        4.2.1 Название темы должно соответствовать содержанию темы (для баг-тем или идей)
+	        4.2.2 Название темы должно быть оформлено по форме в данном разделе (для подачи заявок)
+	        4.2.3 Содержание темы не должно содержать некорректный контекст.
+	            4.2.3.1 Некорректный контекст описывается в пунктах 3.2.1 - 3.2.6
+	    4.3. Избегайте нечитабельного текста (см 3.4)
+	    4.4. Администрация вправе заблокировать ваш аккаунте при многочисленном нарушении правил создания тем.)
+	    4.5. Запрещено создание двух и более тем с одинаковым или незначительно отличающимся содержанием [блокировка публикации на 3-4 дня]
+	5. Ваш профиль.
+	    5.1. Ваш профиль на форуме - ваше личное пространство. Администрация не имеет право изменять/опубликовывать закрытые вами параметры (исключения: некорректные параметры).
+	    5.2. Администрация вправе попросить вас изменить или удалить особый раздел правил, если он является неприемлемым или нарушает правила форума.
+	    5.3. Аватар-изображение вашего профиля не должно содержать некорректного контента, а именно:
+	        5.3.1. изображения из раздела 18+;
+	        5.3.2. изображения с наличием оскорблений/угроз (на любом языке);
+	        5.3.3. изображения со сценами насилия/угнетения/дискриминации;
+	        5.3.4. любые иные шокирующие изображения.
+	    5.4. Администрация вправе удалить ваш аватар, нарушающий правила 5.3.1 - 5.3.4, а также заблокировать аккаунт при рецедиве.
+	6. Система репутации.
+	    6.1. Система репутации не является 100%-ным отражением репутации пользователя.
+	    6.2. За накрутку репутации (в любую сторону) любого пользователя, администрация может обнулить/заблокировать ваш аккаунт.
+		</div>
+	</div>
+
+
+					
+				</div>
+				<ul class='ipsList_inline ipsStreamItem_meta ipsGap:1'>
+					<li class='ipsType_light ipsType_medium'>
+						
+						<i class='fa fa-clock-o'></i> <time datetime='2024-02-02T10:37:22Z' title='02/02/24 10:37' data-short='2 г'>2 февраля, 2024</time>
+						
+					</li>
+					
+					
+						
+							<li>
+
+
+	<div class='ipsReactOverview ipsReactOverview_small ipsType_light'>
+		<ul>
+			<li class='ipsReactOverview_repCount'>
+				43
+			</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Like">
+					
+							<img src='//s3.reallyworld.me/reactions/react_like.png' alt="Like">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Thanks">
+					
+							<img src='//s3.reallyworld.me/reactions/react_thanks.png' alt="Thanks">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Confused">
+					
+							<img src='//s3.reallyworld.me/reactions/react_confused.png' alt="Confused">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Sad">
+					
+							<img src='//s3.reallyworld.me/reactions/react_sad.png' alt="Sad">
+					
+						</span>
+					
+				</li>
+			
+		</ul>
+	</div>
+</li>
+						
+					
+					
+				</ul>
+			
+		
+	</div>
+</li>
+			
+		
+			
+				
+
+<li class='ipsStreamItem ipsStreamItem_contentBlock ipsStreamItem_expanded ipsAreaBackground_reset ipsPad  ' data-role='activityItem' data-timestamp='1655555864'>
+	<div class='ipsStreamItem_container ipsClearfix'>
+		
+			
+			<div class='ipsStreamItem_header ipsPhotoPanel ipsPhotoPanel_mini'>
+				
+					<span class='ipsStreamItem_contentType' data-ipsTooltip title='Тема'><i class='fa fa-comments'></i></span>
+				
+				
+
+	<a href="https://f.reallyworld.me/profile/176-soniloon/" rel="nofollow" data-ipsHover data-ipsHover-target="https://f.reallyworld.me/profile/176-soniloon/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_mini" title="Перейти в профиль Soniloon">
+		<img src='//s3.reallyworld.me/monthly_2023_11/a175666ee1b9be5e.thumb.jpg.617177ba0ce078c757eedd22337ad781.jpg' alt='Soniloon' loading="lazy">
+	</a>
+
+				<div class=''>
+					
+					<h2 class='ipsType_reset ipsStreamItem_title ipsContained_container '>
+						
+						
+								<span>
+
+	<a href="https://f.reallyworld.me/tags/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0/" title="Найти другой контент с тегом 'правила'" class='ipsTag_prefix' rel="tag" data-tag-label='правила'><span>правила</span></a>
+</span>
+						
+						<span class='ipsType_break ipsContained'>
+							<a href='https://f.reallyworld.me/topic/71025-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0/?do=findComment&amp;comment=163822' data-linkType="link" data-searchable> Правила персонала</a>
+						</span>
+						
+					</h2>
+					
+						<p class='ipsType_reset ipsStreamItem_status ipsType_blendLinks'>
+							
+<a href='https://f.reallyworld.me/profile/176-soniloon/' rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target='https://f.reallyworld.me/profile/176-soniloon/?do=hovercard' title="Перейти в профиль Soniloon" class="ipsType_break"><span style='color:#ff6b6b'>Soniloon</span></a> опубликовал тема в <a href='https://f.reallyworld.me/forum/35-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0/'>Правила Персонала.</a>
+						</p>
+					
+					
+						
+					
+				</div>
+			</div>
+			
+				<div class='ipsStreamItem_snippet ipsType_break'>
+					
+					 	
+
+	<div class='ipsType_richText ipsContained ipsType_medium'>
+		<div data-searchable data-findTerm>
+			Правила которые должны соблюдать персонал "ReallyWorld"!
+ 
+
+
+	Если вы подумали пойти в состав "ReallyWorld" то вы должны быть готовы соблюдать список правил приведенные ниже:
+ 
+
+
+	
+		Состав сервера обязан соблюдать признаки культуры делового общения. То есть, состав обязан общаться максимально культурно, снизить до минимума использование матерных слов, соблюдать признаки субординации. Так же, стараться быть стрессоустойчивыми, если вас кто-то оскорбляет, не поддавайтесь агрессии (молча наказали нарушителя, не надо никаких издевок в чат). Так же, если вы находитесь на сервере и часто взаимодействуете с другими членами состава, старайтесь делать всё в рамках приличия (Исключить аморальщину, рофлы в глобал чат и.т.д.). Необходимо отыгрывать 1 час и 30 минут, а также поддерживать дневную норму мутов в количестве 20. При общении с другими игроками старайтесь быть вежливыми, корректными, доброжелательными. Все мы являемся лицом проекта и должны соответствовать данным требованиям. 
+	
+	
+		Каждый член состава несёт ответственность за безопасность своего аккаунта. Вы обязаны соблюдать все меры по обеспечению безопасности своего аккаунта (т.с. привязать аккаунт к VK и вкл. 2FA). Взлом не является оправданием. Наказание за несоблюдение безопасности: «Снятие с должности».
+	
+	
+		Запрещается добавлять высшую администрацию состава в чёрный список (ВКонтакте) : «Снятие с должности + ЧС».
+	
+	
+		Персонал обязан придерживаться культурных правил, соблюдать правила субординации, быть вежливым по отношению к игрокам и остальному персоналу. Наказание за несоблюдение культурных правил: «Красный выговор».
+	
+	
+		Персоналу запрещено регистрировать никнеймы и устанавливать префиксы, прямо или косвенно нарушающие другие пункты правил. Наказание: «Красный выговор».
+	
+	
+		Персоналу запрещено лжесвидетельствовать против других участников состава, а так же шантажировать доказательствами. Наказание: «Красный выговор».
+	
+	
+		Персоналу запрещено флудить, отправлять более 3-ух похожих по смыслу, или одинаковых сообщения подряд в режиме /sw - режим работы. Наказание: «Устный выговор».
+	
+	
+		Персоналу запрещено унижать игроков, дискриминировать по различным признакам, угрожать, насмехаться. Наказание: «Красный выговор».
+	
+	
+		Персоналу запрещено дезинформировать игроков проекта, а так же распространять конфиденциальную информацию касающиеся состава. Наказание: «Снятие с должности».
+	
+	
+		Персоналу запрещено выпрашивать ресурсы у игроков (касается только режима /sw - режим работы). Наказание: «Устный выговор».
+	
+	
+		Запрещено быть в составе на других игровых проектах. Наказание: «Снятие с должности».
+	
+	
+		Запрещено давать данные своего аккаунта кому-либо. Наказание: «Снятие с должности».
+	
+	
+		Запрещено злоупотреблять своими правами в пользу себя, либо друзей. Выдавать шуточные и необоснованные наказания. Наказание: «Красный выговор».
+	
+	
+		Запрещено наказывать модератора своего сервера и менять/снимать наказания другому игроку, которого наказывал не он. Наказание: «Красный выговор».
+	
+	
+		Персоналу запрещено участвовать в конфликтах между игроками, провоцировать их, насмехаться над ними. Даже если это ваш друг. Насмешки с друзьями переносите в лс. Наказание: «Устный выговор».
+	
+
+
+
+	Что такое вообще Красные/Устные выговоры?
+ 
+
+
+	
+		Устный выговор - это наказание которое дается человеку который нарушил какое-либо правило. Он истекает в течении 7 дней. Так же, если  HELPER получил 2 Устных выговора  то из них получится 1 Красный выговор.
+	
+	
+		 Красный выговор - это наказание которое выдается при серьезных нарушениях, либо же образуется от Устных выговоров. Представитель персонала который достиг лимита по Красным выговорам будет снят. Таблица допустимых выговоров чутка ниже.
+	
+
+
+
+	Допустимое кол-во Красных/Устных выговоров для каждой должности:
+ 
+
+
+	
+		HELPER - может иметь 2 Устных и 2 Красных выговоров
+	
+	
+		ST.HELPER - может иметь 3 Устных и 2 Красных выговоров
+	
+	
+		MODERATOR - может иметь 3 Устных и 3 Красных выговоров
+	
+	
+		ST.MODERATOR - может иметь 3 Устных и 3 Красных выговоров
+	
+
+
+
+	------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 
+
+
+	 
+ 
+
+
+	 
+ 
+
+
+	С уважением администрация ReallyWorld'a!
+		</div>
+	</div>
+
+
+					
+				</div>
+				<ul class='ipsList_inline ipsStreamItem_meta ipsGap:1'>
+					<li class='ipsType_light ipsType_medium'>
+						
+						<i class='fa fa-clock-o'></i> <time datetime='2022-06-18T12:37:44Z' title='06/18/22 12:37' data-short='4 г'>18 июня, 2022</time>
+						
+					</li>
+					
+					
+						
+							<li>
+
+
+	<div class='ipsReactOverview ipsReactOverview_small ipsType_light'>
+		<ul>
+			<li class='ipsReactOverview_repCount'>
+				164
+			</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Like">
+					
+							<img src='//s3.reallyworld.me/reactions/react_like.png' alt="Like">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Thanks">
+					
+							<img src='//s3.reallyworld.me/reactions/react_thanks.png' alt="Thanks">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Sad">
+					
+							<img src='//s3.reallyworld.me/reactions/react_sad.png' alt="Sad">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Haha">
+					
+							<img src='//s3.reallyworld.me/reactions/react_haha.png' alt="Haha">
+					
+						</span>
+					
+				</li>
+			
+				
+				<li>
+					
+						<span data-ipsTooltip title="Confused">
+					
+							<img src='//s3.reallyworld.me/reactions/react_confused.png' alt="Confused">
+					
+						</span>
+					
+				</li>
+			
+		</ul>
+	</div>
+</li>
+						
+					
+					
+				</ul>
+			
+		
+	</div>
+</li>
+			
+		
+	</ol>
+
+
+</div>
+		
+	</div>
+</div>
+
+						
+
+
+					</div>
+					
+
+
+					
+<nav class='ipsBreadcrumb ipsBreadcrumb_bottom ipsFaded_withHover'>
+	
+		
+
+
+	
+
+	<ul class='ipsList_inline ipsPos_right'>
+		
+		<li >
+			<a data-action="defaultStream" class='ipsType_light '  href='https://f.reallyworld.me/discover/'><i class="fa fa-newspaper-o" aria-hidden="true"></i> <span>Активность</span></a>
+		</li>
+		
+	</ul>
+
+	<ul data-role="breadcrumbList">
+		<li>
+			<a title="Главная" href='https://f.reallyworld.me/'>
+				<span>Главная <i class='fa fa-angle-right'></i></span>
+			</a>
+		</li>
+		
+		
+			<li>
+				
+					<a href='https://f.reallyworld.me/search/'>
+						<span>Поиск </span>
+					</a>
+				
+			</li>
+		
+	</ul>
+</nav>
+				</div>
+			</div>
+			
+		</main>
+		
+			<footer id='ipsLayout_footer' class='ipsClearfix'>
+				<div class='ipsLayout_container'>
+					
+					
+
+
+<ul class='ipsList_inline ipsType_center ipsSpacer_top' id="elFooterLinks">
+	
+	
+	
+	
+	
+	
+		<li><a rel="nofollow" href='https://f.reallyworld.me/contact/' >Обратная связь</a></li>
+	
+	<li><a rel="nofollow" href='https://f.reallyworld.me/cookies/'>Cookie-файлы</a></li>
+
+</ul>	
+
+
+<p id='elCopyright'>
+	<span id='elCopyright_userLine'> </span>
+	<a rel='nofollow' title='Invision Community' href='https://www.invisioncommunity.com/'>Powered by Invision Community</a><br><a href='https://ipbmafia.ru' style='display:none'>Invision Community Support forums</a>
+</p>
+				</div>
+			</footer>
+			
+<div id='elMobileDrawer' class='ipsDrawer ipsHide'>
+	<div class='ipsDrawer_menu'>
+		<a href='#' class='ipsDrawer_close' data-action='close'><span>&times;</span></a>
+		<div class='ipsDrawer_content ipsFlex ipsFlex-fd:column'>
+			
+				<div class='ipsPadding ipsBorder_bottom'>
+					<ul class='ipsToolList ipsToolList_vertical'>
+						<li>
+							<a href='https://f.reallyworld.me/login/' id='elSigninButton_mobile' class='ipsButton ipsButton_light ipsButton_small ipsButton_fullWidth'>Уже зарегистрированы? Войти</a>
+						</li>
+						
+							<li>
+								
+									<a href='https://f.reallyworld.me/register/' data-ipsDialog data-ipsDialog-size='narrow' data-ipsDialog-title='Регистрация' data-ipsDialog-fixed='true' id='elRegisterButton_mobile' class='ipsButton ipsButton_small ipsButton_fullWidth ipsButton_important'>Регистрация</a>
+								
+							</li>
+						
+					</ul>
+				</div>
+			
+
+			
+
+			<ul class='ipsDrawer_list ipsFlex-flex:11'>
+				
+
+				
+				
+				
+				
+					
+						
+						
+							<li class='ipsDrawer_itemParent'>
+								<h4 class='ipsDrawer_title'><a href='#'>Сайт</a></h4>
+								<ul class='ipsDrawer_list'>
+									<li data-action="back"><a href='#'>Назад</a></li>
+									
+									
+										
+										
+										
+											
+										
+											
+												
+													
+													
+									
+													
+									
+									
+									
+										
+
+
+	
+
+	
+		
+			<li>
+				<a href='https://f.reallyworld.me' >
+					Форумы
+				</a>
+			</li>
+		
+	
+
+	
+
+	
+		
+			<li>
+				<a href='https://f.reallyworld.me/staff/' >
+					Модераторы
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://f.reallyworld.me/online/' >
+					Пользователи онлайн
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://f.reallyworld.me/leaderboard/' >
+					Лидеры
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li class='ipsDrawer_itemParent'>
+								<h4 class='ipsDrawer_title'><a href='#'>Активность</a></h4>
+								<ul class='ipsDrawer_list'>
+									<li data-action="back"><a href='#'>Назад</a></li>
+									
+									
+										
+										
+										
+											
+												
+													
+													
+									
+													
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://f.reallyworld.me/discover/' >
+					Активность
+				</a>
+			</li>
+		
+	
+
+	
+
+	
+
+	
+
+	
+		
+			<li>
+				<a href='https://f.reallyworld.me/search/' >
+					Поиск
+				</a>
+			</li>
+		
+	
+
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+				
+			</ul>
+
+			
+		</div>
+	</div>
+</div>
+
+<div id='elMobileCreateMenuDrawer' class='ipsDrawer ipsHide'>
+	<div class='ipsDrawer_menu'>
+		<a href='#' class='ipsDrawer_close' data-action='close'><span>&times;</span></a>
+		<div class='ipsDrawer_content ipsSpacer_bottom ipsPad'>
+			<ul class='ipsDrawer_list'>
+				<li class="ipsDrawer_listTitle ipsType_reset">Создать...</li>
+				
+			</ul>
+		</div>
+	</div>
+</div>
+			
+			
+
+	
+	<script type='text/javascript'>
+		var ipsDebug = false;		
+	
+		var CKEDITOR_BASEPATH = '//f.reallyworld.me/applications/core/interface/ckeditor/ckeditor/';
+	
+		var ipsSettings = {
+			
+			
+			cookie_path: "/",
+			
+			cookie_prefix: "ips4_",
+			
+			
+			cookie_ssl: true,
+			
+            essential_cookies: ["oauth_authorize","member_id","login_key","clearAutosave","lastSearch","device_key","IPSSessionFront","loggedIn","noCache","hasJS","cookie_consent","cookie_consent_optional","forumpass_*"],
+			upload_imgURL: "//s3.reallyworld.me/set_resources_9/0cb563f8144768654a2205065d13abd6_upload.png",
+			message_imgURL: "//s3.reallyworld.me/set_resources_9/0cb563f8144768654a2205065d13abd6_message.png",
+			notification_imgURL: "//s3.reallyworld.me/set_resources_9/0cb563f8144768654a2205065d13abd6_notification.png",
+			baseURL: "//f.reallyworld.me/",
+			jsURL: "//f.reallyworld.me/applications/core/interface/js/js.php",
+			csrfKey: "c9c696fedd29c54c6916de447081884c",
+			antiCache: "4e52a1ea3c1781480142",
+			jsAntiCache: "4e52a1ea3c1782221405",
+			disableNotificationSounds: true,
+			useCompiledFiles: true,
+			links_external: true,
+			memberID: 0,
+			lazyLoadEnabled: true,
+			blankImg: "//f.reallyworld.me/applications/core/interface/js/spacer.png",
+			googleAnalyticsEnabled: false,
+			matomoEnabled: false,
+			viewProfiles: true,
+			mapProvider: 'none',
+			mapApiKey: '',
+			pushPublicKey: null,
+			relativeDates: true
+		};
+		
+		
+		
+		
+			ipsSettings['maxImageDimensions'] = {
+				width: 1000,
+				height: 750
+			};
+		
+		
+	</script>
+
+
+
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_global/root_library.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_global/root_js_lang_6.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_global/root_framework.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_core/global_global_core.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_global/root_front.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_core/front_front_core.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_core/front_front_search.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//f.reallyworld.me/applications/core/interface/ckeditor/ckeditor/ckeditor.js?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_core/front_app.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+<script type='text/javascript' src='//s3.reallyworld.me/javascript_global/root_map.js.gz?v=4e52a1ea3c1782221405' data-ips></script>
+
+
+
+	<script type='text/javascript'>
+		
+			ips.setSetting( 'date_format', jQuery.parseJSON('"mm\/dd\/yy"') );
+		
+			ips.setSetting( 'date_first_day', jQuery.parseJSON('0') );
+		
+			ips.setSetting( 'ipb_url_filter_option', jQuery.parseJSON('"white"') );
+		
+			ips.setSetting( 'url_filter_any_action', jQuery.parseJSON('"allow"') );
+		
+			ips.setSetting( 'bypass_profanity', jQuery.parseJSON('0') );
+		
+			ips.setSetting( 'emoji_style', jQuery.parseJSON('"native"') );
+		
+			ips.setSetting( 'emoji_shortcodes', jQuery.parseJSON('true') );
+		
+			ips.setSetting( 'emoji_ascii', jQuery.parseJSON('true') );
+		
+			ips.setSetting( 'emoji_cache', jQuery.parseJSON('1731026507') );
+		
+			ips.setSetting( 'image_jpg_quality', jQuery.parseJSON('85') );
+		
+			ips.setSetting( 'cloud2', jQuery.parseJSON('false') );
+		
+			ips.setSetting( 'isAnonymous', jQuery.parseJSON('false') );
+		
+		
+        
+    </script>
+
+
+
+<script type='application/ld+json'>
+{
+    "@context": "http://www.schema.org",
+    "publisher": "https://f.reallyworld.me/#organization",
+    "@type": "WebSite",
+    "@id": "https://f.reallyworld.me/#website",
+    "mainEntityOfPage": "https://f.reallyworld.me/",
+    "name": "ReallyWorld",
+    "url": "https://f.reallyworld.me/",
+    "potentialAction": {
+        "type": "SearchAction",
+        "query-input": "required name=query",
+        "target": "https://f.reallyworld.me/search/?q={query}"
+    },
+    "inLanguage": [
+        {
+            "@type": "Language",
+            "name": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (RU)",
+            "alternateName": "ru-RU"
+        }
+    ]
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://www.schema.org",
+    "@type": "Organization",
+    "@id": "https://f.reallyworld.me/#organization",
+    "mainEntityOfPage": "https://f.reallyworld.me/",
+    "name": "ReallyWorld",
+    "url": "https://f.reallyworld.me/"
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+                "name": "Поиск",
+                "@id": "https://f.reallyworld.me/search/"
+            }
+        }
+    ]
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://schema.org",
+    "@type": "ContactPage",
+    "url": "https://f.reallyworld.me/contact/"
+}	
+</script>
+
+
+
+<script type='text/javascript'>
+    (() => {
+        let gqlKeys = [];
+        for (let [k, v] of Object.entries(gqlKeys)) {
+            ips.setGraphQlData(k, v);
+        }
+    })();
+</script>
+			
+			
+		
+		<!--ipsQueryLog-->
+		<!--ipsCachingLog-->
+		
+		
+			
+		
+		
+			<script>
+  document.addEventListener("DOMContentLoaded", function(event) { 
+    var l = document.links;
+    for(var i=0; i<l.length; i++) {
+        var href = l[i].href;
+        var host = window.location.hostname.split('.');
+        l[i].href = href.replace(/reallyworld.(ru|me|org|online|undefined)/gi, 'reallyworld.' + host[host.length-1]);
+    }
+  });
+</script>
+		
+	</body>
+</html>
